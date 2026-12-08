@@ -771,7 +771,7 @@ export const recentPosts: BlogPost[] = [
     content: `
       <p>A synagogue wants to be open and welcoming. It also has to be ready for a medical crisis during Shabbat services, a fire alarm during Hebrew school, or a threat to the building, each of which brings several agencies through the door at once. Your emergency response plan has to fit with what the local fire department, EMS, and police will do when they arrive.</p>
 
-      <p>That takes more than a written plan. It takes relationships with those agencies, an understanding of their protocols, and people in your building who know their roles when seconds count.</p>
+      <p>That takes more than a written plan. It takes relationships with those agencies, an understanding of their protocols, and people in your building who know their roles.</p>
 
       <h2>Why Multi-Agency Coordination Matters for Connecticut Synagogues</h2>
       <p>Connecticut synagogues sit in very different towns, from New Haven and Hartford to Bloomfield, Stamford, and West Hartford. Each has its own response times, protocols, and resources. Your plan has to reflect the town you are in.</p>
@@ -789,7 +789,7 @@ export const recentPosts: BlogPost[] = [
       <p>Connecticut synagogues have access to resources that many never use:</p>
 
       <h3>Regional Security Coordination</h3>
-      <p>Organizations like the Secure Community Network (SCN) work directly with Connecticut Jewish communities to build relationships between synagogues and law enforcement. Michael Shanbrom, a retired FBI supervisory special agent serving as SCN's Regional Security Advisor, has worked extensively with Connecticut communities to strengthen these connections.</p>
+      <p>Organizations like the Secure Community Network (SCN) work directly with Connecticut Jewish communities to build relationships between synagogues and law enforcement. SCN has regional security advisors who work with local communities on these connections.</p>
 
       <p>If you have not yet connected with SCN or a similar regional security initiative, that is your first call. They can introduce you to the right local contacts and brief you on regional threat assessments.</p>
 
@@ -798,7 +798,7 @@ export const recentPosts: BlogPost[] = [
       <ul>
         <li><strong>Provide facility information:</strong> Floor plans, emergency contacts, access points, security camera locations</li>
         <li><strong>Discuss response protocols:</strong> Where should officers respond? Who meets them? What's the communication plan?</li>
-        <li><strong>Request input on your security plan:</strong> Most departments will gladly review your emergency procedures</li>
+        <li><strong>Request input on your security plan:</strong> Ask the department to review your emergency procedures</li>
         <li><strong>Establish key holder protocols:</strong> Who can provide access after hours? How do police reach them?</li>
       </ul>
 
@@ -813,7 +813,7 @@ export const recentPosts: BlogPost[] = [
         <li><strong>Building access:</strong> Which doors remain unlocked during services? Where are keys/lockboxes located?</li>
         <li><strong>Fire safety systems:</strong> Location of fire alarm panels, sprinkler shut-offs, fire extinguishers</li>
         <li><strong>Occupancy patterns:</strong> When is the building most occupied? Where do large groups gather?</li>
-        <li><strong>Vulnerable populations:</strong> Hebrew school locations, elder care programs, mobility-challenged congregants</li>
+        <li><strong>Vulnerable populations:</strong> Hebrew school locations, elder care programs, congregants with limited mobility</li>
         <li><strong>Utility shut-offs:</strong> Where are the main gas, electric, and water shut-offs?</li>
       </ul>
 
@@ -857,7 +857,7 @@ export const recentPosts: BlogPost[] = [
       <p>Ask your local fire department if your emergency response team can participate in:</p>
       <ul>
         <li>Community CPR/AED training sessions</li>
-        <li>Active threat response training (many CT police departments offer this)</li>
+        <li>Active threat response training (some CT police departments offer this)</li>
         <li>Fire safety and evacuation planning workshops</li>
       </ul>
 
@@ -887,7 +887,7 @@ export const recentPosts: BlogPost[] = [
       <ol>
         <li>Evacuation Coordinator initiates evacuation procedures</li>
         <li>Children's Safety Coordinator ensures Hebrew school/youth groups evacuate with staff</li>
-        <li>Team members sweep building, assist mobility-challenged congregants</li>
+        <li>Team members sweep building, assist congregants with limited mobility</li>
         <li>All personnel move to designated assembly point</li>
       </ol>
 
@@ -986,13 +986,13 @@ export const recentPosts: BlogPost[] = [
         <li><strong>Local emergency management directors:</strong> Many municipalities have EMDs who provide consultation to nonprofits</li>
       </ul>
 
-      <p>Do not build the plan alone. These organizations exist to help with it.</p>
+      <p>Use them. You do not have to build the plan alone.</p>
 
       <h2>Common Coordination Mistakes to Avoid</h2>
       <ul>
         <li><strong>Assuming first responders know your facility:</strong> They do not, so you have to provide the information before they need it.</li>
         <li><strong>Creating plans without first responder input:</strong> They respond to buildings like yours for a living, so ask for their input before you finalize anything.</li>
-        <li><strong>Failing to update contact information:</strong> Outdated contacts waste critical seconds in emergencies.</li>
+        <li><strong>Failing to update contact information:</strong> Outdated contacts cost time in an emergency.</li>
         <li><strong>Not practicing coordination:</strong> Meeting responders for the first time during a crisis is too late.</li>
         <li><strong>Overlooking volunteer security teams:</strong> If you have security volunteers, first responders need to know who they are and how they'll interact.</li>
       </ul>
@@ -1031,7 +1031,7 @@ export const recentPosts: BlogPost[] = [
     publishedAt: "2025-01-18",
     readTime: 7,
     content: `
-      <p>Something happens at one of your buildings. A resident's guest threatens the site manager in the parking lot. A stranger is found sleeping in a stairwell. A maintenance tech opens a unit for a work order and walks into a situation nobody warned him about. The next week, somebody on the ownership side asks the question property managers hear more than any other: "Can we get cameras in there?"</p>
+      <p>Something happens at one of your buildings. A resident's guest threatens the site manager in the parking lot. A stranger is found sleeping in a stairwell. A maintenance tech opens a unit for a work order and walks into a situation nobody warned him about. The next week, somebody on the ownership side asks a question property managers hear often: "Can we get cameras in there?"</p>
 
       <p>Sometimes the answer is yes, but usually it is "not yet." At a 20-, 30-, or 50-unit building, the things that most reduce risk to your staff and residents cost far less than a camera system and get done in a week instead of a quarter. This post walks through what to fix first, then what cameras are actually good for, so that if you do spend the money you spend it once.</p>
 
@@ -1043,7 +1043,7 @@ export const recentPosts: BlogPost[] = [
       <h2>Fix these first</h2>
 
       <h3>1. Key and code control</h3>
-      <p>Walk the building and answer three questions. Who has a key or code to the front door, the mechanical rooms, and the office? When was the last time any of those were changed? What happens when an employee leaves or a resident moves out? At most properties nobody can answer the first question with confidence, and the answer to the second is "when we bought the building." Re-keying and rotating codes costs a few hundred dollars. Not knowing who can get into your building is the single most common finding in a residential security review, and no camera fixes it.</p>
+      <p>Walk the building and answer three questions. Who has a key or code to the front door, the mechanical rooms, and the office? When was the last time any of those were changed? What happens when an employee leaves or a resident moves out? If nobody can answer the first question with confidence, or the answer to the second is "when we bought the building," start here. Re-keying and rotating codes costs a few hundred dollars. Not knowing who can get into your building is a common finding in a residential security review, and no camera fixes it.</p>
 
       <h3>2. Doors that actually close</h3>
       <p>Propped doors, broken closers, and latches that do not catch are how unauthorized people get into buildings. Residents prop doors for convenience, deliveries, or a guest who does not have a key. Fixing closers and latches is a maintenance ticket, not a capital project. If the same door keeps getting propped, the fix is usually a procedural one: a sign, a conversation at the next resident meeting, and a consequence in the lease that management actually applies.</p>
@@ -1052,13 +1052,13 @@ export const recentPosts: BlogPost[] = [
       <p>A dark parking lot or entry is where staff feel most exposed and where the incidents in your logs tend to cluster. Lighting is cheaper than cameras, works whether or not anyone is watching, and improves the footage if you add cameras later. Walk the property after dark with the site manager, note every spot where you would not want to be alone, and fix those spots first.</p>
 
       <h3>4. A rule for who goes into occupied units, and when</h3>
-      <p>Maintenance staff enter occupied units every day, and most companies have no written rule about it. The rule should cover notice to the resident, what to do if the resident is not home and someone else answers, what to do if there are signs of a weapon, drugs, a hoarding condition, or a person in distress, and when a tech should leave and call for backup rather than finish the ticket. This is a page, not a manual, and it protects your people as much as it protects you.</p>
+      <p>Maintenance staff enter occupied units every day, and many companies have no written rule about it. The rule should cover notice to the resident, what to do if the resident is not home and someone else answers, what to do if there are signs of a weapon, drugs, a hoarding condition, or a person in distress, and when a tech should leave and call for backup rather than finish the ticket. This is a page, not a manual, and it protects your people as much as it protects you.</p>
 
       <h3>5. A lone-worker check-in</h3>
       <p>At small buildings there is often one site manager, and at smaller ones a manager who covers several buildings on a rotation. If that person is confronted in the office or the lot, who knows? A simple check-in rule, a text to a supervisor at set times or when starting a lease enforcement conversation, costs nothing and tells you within the hour if something is wrong. Phone apps that do this automatically exist and are inexpensive, but the rule matters more than the tool.</p>
 
       <h3>6. A single incident reporting process</h3>
-      <p>Ask your site managers how they report an incident. If the answers differ by building, you do not have a process. Pick one form, one definition of what counts as an incident, one threshold for calling the regional manager the same day, and one place the reports go. The point is not the paperwork but that a pattern at one building becomes visible to the people who can do something about it. Most companies discover they had five incidents involving the same resident only after the sixth one makes the news.</p>
+      <p>Ask your site managers how they report an incident. If the answers differ by building, you do not have a process. Pick one form, one definition of what counts as an incident, one threshold for calling the regional manager the same day, and one place the reports go. The point is not the paperwork but that a pattern at one building becomes visible to the people who can do something about it. Without that, a company can have five incidents involving the same resident and not see the pattern until the sixth.</p>
 
       <h3>7. Office layout</h3>
       <p>Look at the leasing or management office from the point of view of a staff member alone with an angry visitor. Is there a second way out? Is the desk between the employee and the door, or between the employee and the wall? Can the office door be locked from inside quickly? Rearranging the furniture costs nothing, and while a second exit is sometimes a construction project, knowing you do not have one changes how you staff the office and when you schedule difficult conversations.</p>
@@ -1074,8 +1074,8 @@ export const recentPosts: BlogPost[] = [
 
       <p>Before you sign, decide who is responsible for making sure the system is recording, who can export footage and how long it is kept, and what the policy is on sharing footage with residents and police. A system nobody maintains is worse than none, because people assume it works.</p>
 
-      <h2>What this looks like at a real building</h2>
-      <p>A 32-unit building with one part-time site manager. After a parking lot confrontation, ownership asked for a quote on cameras: eight exterior cameras, a recorder, installation, and a maintenance contract. Before spending that, the fixes that addressed the actual incident were: new exterior lighting on the lot, a written rule that guest parking enforcement happens in daylight with a second person or not at all, a check-in text to the regional manager before any enforcement conversation, and one incident form used across every building the company manages. Total cost was a fraction of the camera quote. Cameras went on the lot entrance later, for identification, once the lighting made the footage usable.</p>
+      <h2>An example</h2>
+      <p>Take a 32-unit building with one part-time site manager. After a parking lot confrontation, ownership asks for a quote on cameras: eight exterior cameras, a recorder, installation, and a maintenance contract. Before spending that, these fixes address the actual incident: new exterior lighting on the lot, a written rule that guest parking enforcement happens in daylight with a second person or not at all, a check-in text to the regional manager before any enforcement conversation, and one incident form used across every building the company manages. Together they cost a fraction of the camera quote. Cameras can go on the lot entrance later, for identification, once the lighting makes the footage usable.</p>
 
       <h2>For nonprofit and affordable housing owners</h2>
       <p>Everything above applies with more force if you are a nonprofit housing provider or you manage affordable units. Budgets are tighter, buildings are often older, and your staff work with residents who may be in crisis more often than at a market-rate property. The procedural fixes are the ones you can afford, and they are the ones a funder, an insurance carrier, or a board will want to see documented. Cameras are a line item, while a written lone-worker policy and a working incident reporting process are a program a funder can recognize.</p>
@@ -1088,7 +1088,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "5-security-priorities-houses-of-worship",
-    summary: "The five things every house of worship should settle first are a named security lead, a working relationship with local police, controlled doors during services, a greeter team that knows what to watch for, and a response plan people have practiced. None of them requires buying equipment.",
+    summary: "The five things every house of worship should address first are one main entrance with greeters during services, check-in and a two-adult rule for children's programs, simple emergency procedures, a walk-through of the building, and a small trained safety team. Most of it takes procedures and training, not equipment.",
     title: "5 Security Priorities Every House of Worship Should Address",
     excerpt:
       "A practical starting point: the five areas that most often drive risk and quick wins.",
@@ -1099,7 +1099,7 @@ export const recentPosts: BlogPost[] = [
     content: `
       <p>You want the doors open and the congregation safe, and it is not obvious where to start.</p>
 
-      <p>After dozens of assessments at churches, synagogues, mosques, and temples, these are the five areas where practical steps most consistently improve security.</p>
+      <p>These are the five areas where practical steps do the most for a church, synagogue, mosque, or temple.</p>
 
       <h2>1. Access Control and Visitor Management</h2>
       <p>Your facility likely has multiple entry points. Do you know who's entering your building during services and events?</p>
@@ -1139,7 +1139,7 @@ export const recentPosts: BlogPost[] = [
       </ul>
 
       <h2>4. Building Security Assessment</h2>
-      <p>Walk your building with fresh eyes, or better, have someone else walk it.</p>
+      <p>Walk your building as if you had never seen it, or better, have someone else walk it.</p>
 
       <p><strong>Look for:</strong></p>
       <ul>
@@ -1169,7 +1169,7 @@ export const recentPosts: BlogPost[] = [
 
       <p>Then move to access control and building security. Finally, formalize a safety team to maintain and improve your security program over time.</p>
 
-      <p>None of this requires a fortress. Awareness, a plan, and practice do most of the work, and your congregation should feel safer, not scared.</p>
+      <p>None of this requires heavy security. Awareness, a plan, and practice do most of the work, and your congregation should feel safer, not scared.</p>
 
       <h2>Need Help Getting Started?</h2>
       <p>We help houses of worship build security programs that fit the way they worship. <a href="/contact">Contact us</a> for a free consultation.</p>
@@ -1194,10 +1194,10 @@ export const recentPosts: BlogPost[] = [
       { question: "Should I hire a security company or employ a guard directly?", answer: "Hire a company if you need coverage quickly, want someone else to handle licensing, scheduling, and replacements, or need fewer than about 60 hours a week. Employ directly if the guard is a permanent part of daily operations, you want control over who is on post, and you have the HR capacity to manage licensing, training, and liability yourself." },
     ],
     content: `
-      <p>We do not sell guard services, so this is written from the side of the table that pays for them. It covers what to decide before you call anyone, how to tell a good company from a bad one, what guards cost in Connecticut, and what the state requires. If you are a house of worship, school, housing provider, or nonprofit, this is the process we walk clients through.</p>
+      <p>We do not sell guard services, so this is written from the side of the table that pays for them. It covers what to decide before you call anyone, how to tell a good company from a bad one, what guards cost in Connecticut, and what the state requires. If you are a house of worship, school, housing provider, or nonprofit, this is the process we recommend.</p>
 
       <h2>Step 1: Decide what the guard is for</h2>
-      <p>Most bad guard contracts start with a vague goal ("we want someone at the door"). Before you request a quote, write one paragraph that answers:</p>
+      <p>Bad guard contracts tend to start with a vague goal ("we want someone at the door"). Before you request a quote, write one paragraph that answers:</p>
       <ol>
         <li><strong>What problem are you solving?</strong> Unwanted visitors during services, after-hours break-ins, aggressive people at the front desk, parking lot incidents, or a one-time event.</li>
         <li><strong>When does it happen?</strong> Specific days and hours. A guard for Sunday 8 a.m. to 1 p.m. costs a fraction of a guard for 24/7 coverage.</li>
@@ -1242,7 +1242,7 @@ export const recentPosts: BlogPost[] = [
         <li><strong>Armed guards</strong> must be at least 21, hold a Connecticut pistol permit, and hold a separate armed endorsement (the blue card), which requires an 8-hour firearms course and an annual refresher.</li>
         <li><strong>The company must register</strong> every officer it places with the state and report departures within five business days. A company that lets unregistered officers work can lose its license.</li>
       </ul>
-      <p>What this means for you: ask to see the guard card for every person assigned to your site, and ask the company to confirm in writing that each is registered under its license. A company that hesitates is telling you something. New York, Massachusetts, and Rhode Island have their own systems; if you are outside Connecticut, ask us or check your state's licensing agency.</p>
+      <p>What this means for you: ask to see the guard card for every person assigned to your site, and ask the company to confirm in writing that each is registered under its license. Treat hesitation as a warning. New York, Massachusetts, and Rhode Island have their own systems; if you are outside Connecticut, ask us or check your state's licensing agency.</p>
 
       <h2>Step 5: Vetting the company</h2>
       <p>Ask every company the same questions and write down the answers.</p>
@@ -1310,9 +1310,7 @@ export const recentPosts: BlogPost[] = [
     publishedAt: "2025-01-05",
     readTime: 7,
     content: `
-      <p>Everyone says you need an emergency response plan, but when you sit down to create one, where do you actually start?</p>
-
-      <p>Here is how to build one, in order, without getting buried.</p>
+      <p>If you know you need an emergency response plan and are not sure where to begin, these ten steps are in the order to do them.</p>
 
       <h2>Step 1: Identify Your Most Likely Scenarios</h2>
       <p>Don't try to plan for everything at once. Start with the most likely emergencies for your organization and location:</p>
@@ -1370,7 +1368,7 @@ export const recentPosts: BlogPost[] = [
       </ul>
 
       <h2>Step 4: Assign Roles and Responsibilities</h2>
-      <p>Great plans fail because no one knows it's their job to execute them.</p>
+      <p>A plan fails when nobody knows which part is their job.</p>
 
       <h3>Create a Basic Response Team:</h3>
       <ul>
@@ -1381,7 +1379,7 @@ export const recentPosts: BlogPost[] = [
         <li><strong>Children/Vulnerable Populations:</strong> Ensures safety of children and those who need assistance</li>
       </ul>
 
-      <p>For smaller organizations, people can wear multiple hats. Just make sure everyone knows their role.</p>
+      <p>For smaller organizations, one person can hold more than one role. Make sure everyone knows theirs.</p>
 
       <h2>Step 5: Map Your Facility</h2>
       <p>Create or update floor plans showing:</p>
@@ -1420,7 +1418,7 @@ export const recentPosts: BlogPost[] = [
       </ul>
 
       <h2>Step 7: Train Your People</h2>
-      <p>What saves lives in the moment is not the plan on paper but the people who have trained on it.</p>
+      <p>A written plan does nothing unless people have trained on it.</p>
 
       <h3>Essential Training:</h3>
       <ul>
@@ -1473,8 +1471,8 @@ export const recentPosts: BlogPost[] = [
         <li>Attend community emergency preparedness meetings</li>
       </ul>
 
-      <h2>Don't Let Perfect Be the Enemy of Good</h2>
-      <p>The best emergency response plan is the one you have and use, not the perfect one you never finish.</p>
+      <h2>Start Small</h2>
+      <p>A short plan that people use is better than a complete one that never gets finished.</p>
 
       <p>Start with one scenario, write down the basic procedures, train a few people, and run one drill. Then build from there.</p>
 
