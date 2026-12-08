@@ -33,6 +33,392 @@ export interface BlogPost {
 
 export const recentPosts: BlogPost[] = [
   {
+    slug: "flagging-violent-patients-connecticut-working-group",
+    title: "Flagging Patients With a History of Violence: What Connecticut Is Studying",
+    summary: "A Connecticut working group is studying whether providers should report patient violence through the State-wide Health Information Exchange so that other providers are alerted before a visit. Its report is due to the legislature by January 1, 2027; nothing is required of providers yet, and a practice can put the same protection in its own records now.",
+    excerpt:
+      "What the working group was asked to study, the questions any flagging system has to answer, and how to set up a safety flag in your own practice without waiting for the state.",
+    featuredImage: "/assets/images/blog/img-2.jpg",
+    category: "industry-news",
+    publishedAt: "2026-12-08",
+    readTime: 5,
+    faqs: [
+      { question: "Does Connecticut require providers to flag violent patients?", answer: "No. Section 3 of Public Act 26-12 created a working group to study the idea and report to the Public Health Committee by January 1, 2027. A requirement would need a new law." },
+      { question: "Can a medical practice put a safety alert on a patient's chart?", answer: "Most electronic health record systems support a behavioral or safety alert. A practice should have a short written policy on what earns a flag, who can add one, and how often flags are reviewed, and should check privacy rules with its attorney or compliance officer before sharing a flag outside the organization." },
+    ],
+    content: `
+      <p>When a patient assaults a nurse at one practice, the next practice to see that patient has no way of knowing. Connecticut is looking at whether that should change.</p>
+
+      <h2>What the state is studying</h2>
+      <p>Section 3 of <a href="https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00012-R00HB-05003-PA.pdf">Public Act 26-12</a> set up a working group to study two things:</p>
+      <ol>
+        <li>A way for providers whose electronic health records connect to the State-wide Health Information Exchange to report incidents of patient violence against a provider.</li>
+        <li>An alert to a provider on that system when they accept a new patient, or schedule a visit with an existing one, who has a documented history of such incidents.</li>
+      </ol>
+      <p>The members are appointed by the chairs and ranking members of the legislature's Public Health Committee, and the report goes back to that committee by January 1, 2027. This is a feasibility study. It does not require anything of providers, and any requirement would take a new bill.</p>
+
+      <h2>The hard questions</h2>
+      <p>The idea is simple. The details are harder, and the report is worth reading for how it answers these:</p>
+      <ul>
+        <li>What counts as an incident? A physical assault only, or threats and verbal abuse as well?</li>
+        <li>Who decides to record it, and on what evidence?</li>
+        <li>Who sees the flag, and how much detail does it carry?</li>
+        <li>How does a patient find out about a flag and contest one that is wrong?</li>
+        <li>How long does a flag last?</li>
+        <li>How do you keep a flag from turning into worse care for that patient?</li>
+      </ul>
+
+      <h2>You do not have to wait for the state</h2>
+      <p>A statewide alert, if it happens, will take time. Your own staff can be warned this month. Most electronic health record systems already allow a behavioral or safety alert on a chart. What is usually missing is the policy around it.</p>
+      <ol>
+        <li>Write down what earns a flag, who can add one, and who reviews it. One page is enough.</li>
+        <li>Record incidents the same way each time: date, what happened, who was involved, what staff did. Facts only.</li>
+        <li>Attach a plan to every flag. Two staff in the room, a room near the exit, a visit booked when the office is fully staffed, or a telehealth visit.</li>
+        <li>Make checking for flags part of rooming a patient and part of preparing for a home visit.</li>
+        <li>Review flags on a schedule and remove the ones that no longer apply.</li>
+        <li>Before you share a flag with anyone outside your organization, ask your attorney or compliance officer.</li>
+      </ol>
+      <p>A flag with no plan attached does not protect anyone. Staff see the warning and then have to work out for themselves what to do about it.</p>
+
+      <h2>Why practices are paying attention now</h2>
+      <p>The same act raised the workers' compensation benefit for health care staff injured in an assault to 100% of average weekly earnings, with no weekly cap, as of October 1, 2026. We covered that in <a href="/blog/connecticut-public-act-26-12-assault-workers-comp">what Public Act 26-12 changed</a>. Knowing which patients have been violent before is one of the few prevention steps that costs nothing but staff time.</p>
+      <p>We will update this post when the working group's report is out. If you want help writing a flag policy or the visit plans that go with it, that is part of our <a href="/services/workplace-violence-employee-safety">workplace violence and employee safety</a> work.</p>
+      <p><em>This is general information, not legal advice.</em></p>
+    `,
+  },
+  {
+    slug: "connecticut-security-guard-contractor-change-90-day-rule",
+    title: "Changing Security Guard Companies in Connecticut After July 1, 2027",
+    summary: "Starting July 1, 2027, when a covered Connecticut building changes security guard companies, the new company must offer jobs to the outgoing company's guards and keep them for at least 90 days. The building owner or manager must give written notice at least 15 days before the change, so a contractor switch has to be planned further ahead.",
+    excerpt:
+      "Which buildings are covered, the notice and job-offer deadlines, the penalties, and what to do about a guard contract that is not working.",
+    featuredImage: "/assets/images/blog/img-5.jpg",
+    category: "industry-news",
+    publishedAt: "2026-12-04",
+    readTime: 7,
+    faqs: [
+      { question: "Does the Connecticut worker retention law apply to security guards?", answer: "Yes. Section 9 of Public Act 26-12, effective July 1, 2027, covers security guards, front-desk workers, janitors, maintenance employees, concierges, door attendants, and building superintendents who work at a covered location at least 16 hours a week and have been there at least 60 days." },
+      { question: "Which buildings are covered?", answer: "Apartment buildings or complexes with 50 or more units, commercial centers and office buildings over 75,000 square feet, municipal buildings, public and nonpublic schools, independent colleges, museums, arenas and performance halls, shopping malls, bank branches, industrial sites, pharmaceutical labs, warehouses, airports, and train stations." },
+      { question: "Can the new guard company refuse to keep a guard?", answer: "Only in limited cases. It does not have to keep a worker whose attendance and performance records under the old contract would lead a reasonably prudent employer to terminate them, and if it needs fewer people it keeps workers by seniority. During the 90 days it cannot fire a retained worker without just cause." },
+    ],
+    content: `
+      <p>If you manage a building and you are unhappy with your contract guards, the usual move is to change companies. Starting July 1, 2027, that comes with a new rule in Connecticut: the next company has to keep the current guards for 90 days.</p>
+      <p>The rule is in Section 9 of <a href="https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00012-R00HB-05003-PA.pdf">Public Act 26-12</a>. It covers building service workers generally, and security guards and front-desk staff are named in it.</p>
+
+      <h2>Where it applies</h2>
+      <ul>
+        <li>Apartment buildings or complexes with 50 or more units</li>
+        <li>Commercial centers and office buildings over 75,000 square feet</li>
+        <li>Municipal office buildings and facilities</li>
+        <li>Public and nonpublic schools, and independent colleges and universities</li>
+        <li>Museums, convention centers, arenas, and performance halls</li>
+        <li>Shopping malls and bank branches</li>
+        <li>Industrial sites, pharmaceutical labs, and warehouses</li>
+        <li>Airports and train stations</li>
+      </ul>
+      <p>A worker is covered after 60 days at the site at 16 or more hours a week. Managers and supervisors are not. The federal government, the state, and the Connecticut Airport Authority are excluded. Towns and cities are not.</p>
+      <p>Three things trigger it: a service contract ends or is not renewed, the building takes the work in-house, or the property is sold.</p>
+
+      <h2>The deadlines</h2>
+      <table>
+        <thead><tr><th>When</th><th>Who</th><th>What</th></tr></thead>
+        <tbody>
+          <tr><td>At least 15 days before the change</td><td>Building owner or manager</td><td>Written notice to the outgoing contractor, each affected worker, and any union, and posted at the site. Include the new employer's name, phone, and address if known.</td></tr>
+          <tr><td>Within 3 days of that notice</td><td>Outgoing contractor</td><td>Gives the new employer each worker's name, hire date, and job classification</td></tr>
+          <tr><td>At least 5 days before the old contract ends, or 15 days before the new one starts, whichever is later</td><td>New employer</td><td>Hand-delivers a written job offer to each worker in a language the worker is fluent in. The worker gets at least 10 days to accept.</td></tr>
+          <tr><td>First 90 days</td><td>New employer</td><td>Keeps the workers. No firing without just cause.</td></tr>
+          <tr><td>After 90 days</td><td>New employer</td><td>Written performance evaluation for each worker, and an offer of continued employment if the work was satisfactory</td></tr>
+        </tbody>
+      </table>
+      <p>If the new employer needs fewer people than the old one had, it keeps workers by seniority within each job classification and hires from a preferential list if positions open during the 90 days.</p>
+
+      <h2>Penalties</h2>
+      <ul>
+        <li>A new employer that fails to retain a worker, or fires one in violation of the rule, pays $500 to $1,000 per worker for each day the violation continues.</li>
+        <li>A building owner, manager, or outgoing contractor that misses the notice requirements pays $50 to $200 per worker per day.</li>
+        <li>Workers can sue the owner, the outgoing contractor, or the new employer, or file with the Labor Commissioner, for back pay, reinstatement, damages, and attorney's fees.</li>
+      </ul>
+
+      <h2>What this means if you manage a building</h2>
+      <p><strong>If the problem is the people on post, a new company no longer fixes it for the first three months.</strong> The same guards will be at the same desk. The one exception is a worker whose attendance and performance records would lead a reasonably prudent employer to let them go. That means records. If a guard is sleeping on post or missing rounds, write it up now and send it to the current contractor in writing. Complaints made by phone will not help you later.</p>
+      <p><strong>If the problem is the company</strong> (supervision, billing, no-shows, no reports), a switch still makes sense. Build the time in. Count back at least 15 days from the changeover for the notice, plus however long your selection takes.</p>
+      <p><strong>Put the rule in your bid documents.</strong> Ask each bidder to confirm it will make the offers and carry the staff for 90 days, and how it will supervise and retrain them. Our <a href="/blog/security-guard-contract-checklist">guard contract checklist</a> covers the rest of what to get in writing.</p>
+      <p><strong>Bringing security in-house counts.</strong> If you end the contract and hire your own guards, you are the successor employer and the retention rule applies to you.</p>
+      <p><strong>Ask whether you need guards for those hours at all.</strong> A contract change is the natural point to look at this. For a lot of buildings, working door hardware, cameras someone reviews, and a procedure for front-desk staff cover more hours for less money. We laid out the comparison in <a href="/blog/security-guards-vs-cameras">guards vs. cameras</a>.</p>
+
+      <h2>Before July</h2>
+      <p>If your guard contract comes up for renewal in the second half of 2027, decide in the spring whether you are renewing, rebidding, or changing the approach. We help property managers and facilities directors scope the work, write the request for proposals, and review bids through our <a href="/services/security-personnel-management">security personnel management</a> service.</p>
+      <p><em>This is general information, not legal advice. Have your attorney review your contracts and notices.</em></p>
+    `,
+  },
+  {
+    slug: "cost-of-workplace-assault-connecticut-employer",
+    title: "What a Workplace Assault Costs a Connecticut Employer",
+    summary: "An assault on an employee costs the employer workers' compensation, salary, shift coverage, management time, and usually higher insurance costs later. For Connecticut health care providers and school districts the bill went up on October 1, 2026, when assault claims began paying 100% of average weekly earnings with no weekly cap.",
+    excerpt:
+      "Where the costs land, who pays each one, a worksheet for estimating a single incident, and a worked example.",
+    featuredImage: "/assets/images/blog/img-6.jpg",
+    category: "emergency-preparedness",
+    publishedAt: "2026-12-01",
+    readTime: 6,
+    faqs: [
+      { question: "Who pays when an employee is assaulted at work in Connecticut?", answer: "Workers' compensation benefits are paid by the employer's insurer, its risk pool, or the employer itself if self-insured. The employer pays for shift coverage, management time, and any salary it owes above the comp award, and its future premiums or pool contributions may rise with its claim history." },
+      { question: "What is the workers' compensation rate for an assault on a health care worker in Connecticut?", answer: "Since October 1, 2026, a covered health care or school employee who cannot work because of an on-the-job assault receives 100% of average weekly earnings with no weekly cap, under Public Act 26-12. The standard rate for other injuries is 75% of after-tax average weekly earnings up to the state maximum." },
+    ],
+    content: `
+      <p>The emergency room bill is the cost people think of first when an employee is assaulted. It is one line out of seven.</p>
+
+      <h2>Where the money goes</h2>
+      <table>
+        <thead><tr><th>Cost</th><th>Who pays</th><th>What drives it</th></tr></thead>
+        <tbody>
+          <tr><td>Weekly workers' comp benefit</td><td>Insurer, risk pool, or a self-insured employer</td><td>Weeks out of work and the benefit rate</td></tr>
+          <tr><td>Medical care</td><td>Insurer, pool, or self-insured employer</td><td>Severity of the injury</td></tr>
+          <tr><td>Salary above the comp award</td><td>Employer</td><td>Covered health care and school employers must continue full salary</td></tr>
+          <tr><td>Covering the shift</td><td>Employer</td><td>Overtime, agency staff, or substitutes</td></tr>
+          <tr><td>Manager and HR time</td><td>Employer</td><td>Investigation, reports, claim paperwork, return-to-work planning</td></tr>
+          <tr><td>Future premiums or pool contributions</td><td>Employer, in later years</td><td>Coverage is usually priced partly on the employer's own claim history</td></tr>
+          <tr><td>Turnover</td><td>Employer</td><td>Recruiting and training a replacement if the employee does not return, or if coworkers leave</td></tr>
+        </tbody>
+      </table>
+
+      <h2>What changed for health care and schools</h2>
+      <p>Since October 1, 2026, <a href="https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00012-R00HB-05003-PA.pdf">Public Act 26-12</a> pays covered health care and school employees 100% of average weekly earnings when an assault at work leaves them unable to work, with no weekly cap. The standard rate is 75% of after-tax earnings up to the state maximum. The employee also keeps full salary while out, less the comp award, and the absence cannot be charged to sick, vacation, or personal leave. The details and the list of covered employers are in <a href="/blog/connecticut-public-act-26-12-assault-workers-comp">our explainer on the act</a>.</p>
+      <p>One part of the same statute applies to every employer: an injury caused by a cited safety violation that was not corrected by the citation's deadline is paid at 100% of average weekly earnings.</p>
+
+      <h2>Worksheet: one incident</h2>
+      <ol>
+        <li>Employee's average weekly earnings: $____</li>
+        <li>Weeks out of work: ____</li>
+        <li>Comp benefit (line 1 × line 2): $____</li>
+        <li>Weekly cost to cover the shift: $____</li>
+        <li>Coverage cost (line 4 × line 2): $____</li>
+        <li>Hours of manager and HR time × hourly cost: $____</li>
+        <li>Medical bills, repairs, and other costs: $____</li>
+        <li><strong>Total (lines 3 + 5 + 6 + 7): $____</strong></li>
+      </ol>
+
+      <h2>An example</h2>
+      <p>These figures are made up to show the arithmetic. A medical assistant at a covered practice earns $900 a week and is out for 4 weeks after a patient assaults her. The practice covers her shifts with an agency temp at $1,800 a week. The office manager and HR spend 10 hours on it at $60 an hour.</p>
+      <table>
+        <thead><tr><th>Item</th><th>Amount</th><th>Paid by</th></tr></thead>
+        <tbody>
+          <tr><td>Comp benefit: $900 × 4 weeks</td><td>$3,600</td><td>Insurer</td></tr>
+          <tr><td>Agency temp: $1,800 × 4 weeks</td><td>$7,200</td><td>Practice</td></tr>
+          <tr><td>Manager and HR time: 10 hours × $60</td><td>$600</td><td>Practice</td></tr>
+          <tr><td><strong>Total before medical bills</strong></td><td><strong>$11,400</strong></td><td></td></tr>
+        </tbody>
+      </table>
+      <p>The practice pays $7,800 of that directly. Medical bills and any later change in its premium are on top.</p>
+
+      <h2>Compare that with the fix</h2>
+      <p>Run the worksheet with your own numbers, then price the controls that address how the incident happened: a duress button at the front desk, a check-in procedure for staff who work alone, de-escalation training, a waiting room rearranged so staff can get out. Most of the findings in a <a href="/blog/workplace-violence-risk-assessment">workplace violence risk assessment</a> cost staff time and nothing else.</p>
+      <p>Start with your own history. Pull two years of incident reports, including threats and near misses, and mark where and when each one happened. If you have no reports, ask staff. The gap between what was written down and what people tell you is usually the first finding. The free <a href="/assessment">security self-assessment</a> covers this area if you want a quick read on where you stand.</p>
+      <p><em>This is general information, not legal or insurance advice. Talk to your insurer, pool, or broker about your own coverage.</em></p>
+    `,
+  },
+  {
+    slug: "home-visit-safety-connecticut-home-health-agencies",
+    title: "Home Visit Safety for Connecticut Home Health Agencies",
+    summary: "Home health aides and nurses work alone in homes the agency does not control, and since October 1, 2026 Connecticut pays them 100% of average weekly earnings in workers' compensation when they are assaulted on the job. A written home-visit protocol with intake screening, check-ins, and a missed-check-out procedure is the main protection for staff and for the agency.",
+    excerpt:
+      "Screening questions to ask before the first visit, what staff should do during it, and a timed procedure for when someone does not check out.",
+    featuredImage: "/assets/images/blog/img-3.jpg",
+    category: "training-tips",
+    publishedAt: "2026-11-25",
+    readTime: 6,
+    faqs: [
+      { question: "Are home health aides covered by Connecticut's assault workers' comp law?", answer: "Yes. Public Act 26-12 names home health care agencies and home health aide agencies. A covered employee who cannot work because of an assault on the job receives 100% of average weekly earnings with no weekly cap, keeps full salary less the comp award, and cannot have the absence charged to leave." },
+      { question: "What should a lone-worker check-in procedure include?", answer: "A check-in on arrival and a check-out on leaving, a named person watching for missed check-outs on every shift, and a written timeline for what that person does when one is missed: call the worker, call the home and the emergency contact, then ask police for a welfare check." },
+    ],
+    content: `
+      <p>A home health aide works alone, behind a closed door, in a place the employer has never seen. A policy that says staff may leave if they feel unsafe is a start. It does not tell the agency, in time, that something has gone wrong.</p>
+
+      <h2>What changed</h2>
+      <p>Home health care agencies and home health aide agencies are named in <a href="https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00012-R00HB-05003-PA.pdf">Public Act 26-12</a>. Since October 1, 2026, an employee who cannot work because of an assault on the job gets 100% of average weekly earnings in workers' comp with no weekly cap, keeps full salary while out, and cannot be charged leave for the absence. Agencies with 50 or more employees were already required by Connecticut law to assess workplace violence risk every year and keep a prevention plan; we cover that in <a href="/blog/workplace-violence-risk-assessment">what a workplace violence risk assessment covers</a>.</p>
+
+      <h2>Before the first visit</h2>
+      <p>Ask at intake, write down the answers, and update them when something changes:</p>
+      <ol>
+        <li>Who lives in the home or visits regularly?</li>
+        <li>Are there firearms or other weapons in the home, and can they be locked away during visits?</li>
+        <li>Are there animals, and can they be kept in another room?</li>
+        <li>Has anyone in the home been violent or threatening toward staff or caregivers before?</li>
+        <li>Is anyone in the home using alcohol or drugs in a way that could affect a visit?</li>
+        <li>Where should staff park, and which door should they use?</li>
+      </ol>
+      <p>Any concern gets a flag that the assigned worker sees before walking in, and a plan: two-person visits, daytime only, animals secured before arrival, weapons locked up, or telehealth in place of an in-person visit. The answers are only useful if they reach the person doing the visit. A common failure is that they are collected at intake and never leave the intake file.</p>
+
+      <h2>During the visit</h2>
+      <ul>
+        <li>Check in on arrival and check out on leaving, by text or an app.</li>
+        <li>Phone charged, location sharing on for the shift.</li>
+        <li>Park facing out, in a lit spot, where you cannot be blocked in.</li>
+        <li>Note the exits when you walk in. Stay between the patient and the door when you can.</li>
+        <li>Leave if it feels wrong. The agency has to back this up the first time someone does it, or nobody will do it again.</li>
+      </ul>
+
+      <h2>When someone does not check out</h2>
+      <p>This is the part that tends not to get written down. A check-in system that nobody is watching does nothing. Name the person responsible on every shift, including evenings and weekends, and give them a timeline. The times below are an example; set yours to fit your visit lengths.</p>
+      <table>
+        <thead><tr><th>After the scheduled check-out</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td>15 minutes</td><td>Call and text the worker</td></tr>
+          <tr><td>30 minutes</td><td>Call the patient's home and the worker's emergency contact</td></tr>
+          <tr><td>45 minutes</td><td>Ask local police for a welfare check at the address</td></tr>
+        </tbody>
+      </table>
+      <p>Log each step with the time. Run a drill once a year so the on-call supervisor has done it before it counts.</p>
+
+      <h2>After an incident</h2>
+      <ul>
+        <li>Get the worker safe and get them medical care if needed.</li>
+        <li>File the incident report and the comp claim the same day. If it was an assault, say so.</li>
+        <li>Tell payroll the absence is not charged to leave.</li>
+        <li>Flag the home and decide how the next visit will happen before anyone goes back.</li>
+      </ul>
+      <p>We write lone-worker protocols, intake screening, and missed-check-out procedures as part of our <a href="/services/workplace-violence-employee-safety">workplace violence and employee safety</a> service, and train the supervisors who run them.</p>
+      <p><em>This is general information, not legal advice.</em></p>
+    `,
+  },
+  {
+    slug: "front-desk-safety-medical-dental-offices-connecticut",
+    title: "Front-Desk Safety at Connecticut Medical and Dental Offices",
+    summary: "Front-desk staff at Connecticut medical and dental offices are now covered by the state's higher workers' compensation benefit for employees assaulted at work, in effect since October 1, 2026. The front desk is where an upset patient or family member meets staff first, and most of what makes it safer is layout and procedure.",
+    excerpt:
+      "Why receptionists and check-in staff are covered by the new law, a layout checklist, six procedures every office should have, and what to say to an upset patient.",
+    featuredImage: "/assets/images/blog/img-1.jpg",
+    category: "training-tips",
+    publishedAt: "2026-11-20",
+    readTime: 6,
+    faqs: [
+      { question: "Are medical receptionists covered by Connecticut's assault workers' comp law?", answer: "Yes. Public Act 26-12 covers employees who have direct contact with patients or their families when collecting or processing information for patient forms and records, or when escorting or directing them on the premises, as well as other employees of the facility. Covered employers include physician-owned medical offices, dental offices, outpatient clinics, urgent care facilities, and community health centers." },
+      { question: "When should front-desk staff call 911?", answer: "For any threat of violence, any weapon, any physical contact, or a person who refuses to leave after being asked. Staff should not need a manager's permission to make the call." },
+    ],
+    content: `
+      <p>Most of the shouting and threats at a front desk never reach an incident report. The people who set the budget see the reports, so they tend to think it is rare. The people at the desk know it is not.</p>
+
+      <h2>Why this is now a workers' comp issue</h2>
+      <p><a href="https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00012-R00HB-05003-PA.pdf">Public Act 26-12</a> took effect October 1, 2026. A covered health care employee who cannot work because of an assault on the job now gets 100% of average weekly earnings in workers' comp, with no weekly cap, plus full salary while out and no charge to leave.</p>
+      <p>The law does not stop at clinical staff. It covers people who collect or process information for patient forms and records, and people who escort or direct patients and families on the premises. That describes receptionists, schedulers, and check-in staff. The covered employers include physician-owned medical offices, dental offices, outpatient clinics, urgent care facilities, and community health centers. The full list is in <a href="/blog/connecticut-public-act-26-12-assault-workers-comp">our explainer on the act</a>.</p>
+
+      <h2>What sets people off</h2>
+      <ul>
+        <li>Billing and insurance disputes</li>
+        <li>Long waits, cancelled appointments, and late arrivals who are turned away</li>
+        <li>A refused prescription, referral, or form</li>
+        <li>Someone who is intoxicated or in a mental health crisis</li>
+        <li>Family members arguing with each other in the waiting room</li>
+        <li>A domestic situation that follows a patient or an employee to the office</li>
+      </ul>
+      <p>Watch opening, closing, and lunch. Those are the times one person is most likely to be at the desk alone.</p>
+
+      <h2>Layout</h2>
+      <table>
+        <thead><tr><th>Check</th><th>What you want</th></tr></thead>
+        <tbody>
+          <tr><td>Exit route</td><td>Staff can leave the desk without passing the patient</td></tr>
+          <tr><td>Counter</td><td>Hard to reach or climb across from the patient side</td></tr>
+          <tr><td>Door to the clinical area</td><td>Locks, and opens from the staff side only</td></tr>
+          <tr><td>Counter top</td><td>No staplers, scissors, or hole punches within a patient's reach</td></tr>
+          <tr><td>Sight lines</td><td>Staff see the entrance and the whole waiting room; other staff can see the desk</td></tr>
+          <tr><td>Duress alarm</td><td>A button or app that quietly alerts the back office, tested monthly</td></tr>
+          <tr><td>Parking and exits</td><td>Lit, and staff leaving after dark walk out together</td></tr>
+        </tbody>
+      </table>
+      <p>The first row matters most. If the reception desk sits in an alcove with one way out, the patient is standing in it.</p>
+
+      <h2>Six procedures</h2>
+      <ol>
+        <li><strong>Nobody works the desk alone at opening or closing.</strong> When it cannot be avoided, that person texts a manager at the start and the end.</li>
+        <li><strong>A code word.</strong> One phrase on the phone or intercom that means "come to the front now."</li>
+        <li><strong>A named person takes over escalations.</strong> The receptionist should not be the one settling a billing fight. Name who steps in, and a backup.</li>
+        <li><strong>Clear rules for calling 911.</strong> A threat, a weapon, any physical contact, or someone who will not leave when asked. No permission needed.</li>
+        <li><strong>A way to bar someone.</strong> Know how your practice ends a patient relationship and how to ask police for a trespass notice.</li>
+        <li><strong>Every incident written down that day.</strong> Threats and near misses too.</li>
+      </ol>
+
+      <h2>What to say</h2>
+      <ol>
+        <li>Stay behind the counter. Keep your way out clear.</li>
+        <li>Short sentences, calm voice, their name. "I can see this is frustrating. Let me find out what I can do."</li>
+        <li>Give a next step and a time. "I'm getting the office manager. Have a seat; it will be about five minutes."</li>
+        <li>If it escalates, one limit. "I want to help, and I can't while you're shouting. If it keeps up I'll have to ask you to leave."</li>
+        <li>If they threaten anyone or reach for something, step away, use the code word or the alarm, and call 911.</li>
+      </ol>
+
+      <h2>Afterward</h2>
+      <p>Get the employee care if they need it and do not leave them alone at the desk for the rest of the day. File the incident report and the comp claim the same day, and call it an assault if it was one. Tell payroll the absence does not come out of the employee's leave. Within a week, sit down with the people involved and change one thing about the layout or the procedure.</p>
+      <p>We do front-desk walk-throughs and <a href="/services/staff-training">staff training</a> for practices. The free <a href="/assessment">security self-assessment</a> will tell you how your office compares before you call anyone.</p>
+      <p><em>This is general information, not legal advice.</em></p>
+    `,
+  },
+  {
+    slug: "connecticut-public-act-26-12-assault-workers-comp",
+    title: "Connecticut Public Act 26-12: What Changed for Assaults on Health Care and School Staff",
+    summary: "Since October 1, 2026, Connecticut workers' compensation pays health care workers and school staff who cannot work after an on-the-job assault 100% of their average weekly earnings, with no weekly cap. Full salary continues while they are out, and the absence cannot be charged to sick, vacation, or personal leave.",
+    excerpt:
+      "Who is covered, what an injured employee receives, who pays for it, and five things an employer should do now.",
+    featuredImage: "/assets/images/blog/img-4.jpg",
+    category: "industry-news",
+    publishedAt: "2026-11-17",
+    readTime: 7,
+    faqs: [
+      { question: "What does Public Act 26-12 change about workers' compensation in Connecticut?", answer: "Section 1 amends Connecticut General Statutes section 31-307. A covered health care or school employee who is totally or partially unable to work because of a physical or negligent assault on the job receives 100% of average weekly earnings with no weekly cap, payment for related medical and other necessary services, lost wages for court appearances about the assault, and full salary while absent, less the comp award. The absence cannot be charged to sick, vacation, or personal leave." },
+      { question: "Which health care employers are covered?", answer: "Hospitals, nursing homes, rest homes, home health care agencies, home health aide agencies, emergency medical services organizations, assisted living services agencies, outpatient clinics, outpatient surgical facilities, community health centers, urgent care facilities, physician-owned medical offices, dental offices, and infirmaries operated by educational institutions. Facilities operated by the state are excluded, except the University of Connecticut Health Center." },
+      { question: "Does the law apply to nonprofits, housing providers, or houses of worship?", answer: "Not unless they operate a covered health care facility or are a board of education. Other employers pay assault claims at the standard workers' compensation rate and remain subject to OSHA's General Duty Clause." },
+      { question: "When did it take effect?", answer: "October 1, 2026. The governor signed the act on May 11, 2026." },
+    ],
+    content: `
+      <p>Connecticut changed what happens when a nurse, a medical receptionist, or a teacher is assaulted at work. The change took effect October 1, 2026. Dental offices and urgent care centers may not expect to be on the list, but they are.</p>
+      <p>The rule is in Section 1 of <a href="https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00012-R00HB-05003-PA.pdf">Public Act 26-12</a>, which amends section 31-307 of the Connecticut General Statutes.</p>
+
+      <h2>Who is covered</h2>
+      <table>
+        <thead><tr><th>Group</th><th>Employees</th><th>Employers</th></tr></thead>
+        <tbody>
+          <tr><td>Health care</td><td>Anyone employed directly or indirectly by the facility, or volunteering there, who gives direct patient care or has direct contact with patients or families while processing forms and records or escorting them on the premises. Other employees of the facility are covered as well.</td><td>Hospitals, nursing homes, rest homes, home health care and home health aide agencies, EMS organizations, assisted living services agencies, outpatient clinics, outpatient surgical facilities, community health centers, urgent care facilities, physician-owned medical offices, dental offices, and school and college infirmaries</td></tr>
+          <tr><td>Education</td><td>Board members, teachers, and other employees, including student teachers</td><td>Local and regional boards of education, the State Board of Education, the Board of Regents for Higher Education, and the UConn Board of Trustees, including UConn Health</td></tr>
+        </tbody>
+      </table>
+      <p>State-operated health care facilities are excluded, with one exception: UConn Health Center.</p>
+      <p>The injury has to come from a physical or negligent assault while the employee is doing the job.</p>
+
+      <h2>What the employee receives</h2>
+      <table>
+        <thead><tr><th></th><th>Ordinary work injury</th><th>Assault on a covered employee</th></tr></thead>
+        <tbody>
+          <tr><td>Weekly benefit</td><td>75% of average weekly earnings after taxes</td><td>100% of average weekly earnings</td></tr>
+          <tr><td>Weekly cap</td><td>State maximum applies</td><td>No cap</td></tr>
+          <tr><td>Court appearances about the assault</td><td>Not included</td><td>Lost wages are paid</td></tr>
+          <tr><td>Salary while out</td><td>Not required</td><td>Full salary continues; the comp award may be deducted from it</td></tr>
+          <tr><td>Sick, vacation, personal leave</td><td>Not addressed</td><td>Cannot be charged</td></tr>
+        </tbody>
+      </table>
+      <p>For school employees, part of this is not new. A separate statute, section 10-236a, already required full salary and protected leave after an assault. The act repeals that section and moves the rule into the workers' compensation law, where it adds the uncapped 100% benefit. For health care employers, all of it is new.</p>
+      <p>The same section says something that applies to every employer in the state: an injury caused by a safety violation that was cited and not corrected by the deadline is paid at 100% of average weekly earnings.</p>
+
+      <h2>Who pays</h2>
+      <ul>
+        <li>The comp benefit is paid by the employer's insurer or risk pool, or by the employer if it is self-insured.</li>
+        <li>The employer continues full salary and deducts the comp award, so it covers whatever difference there is.</li>
+        <li>The employer also pays for the things comp never covered: someone to work the shift, the time managers and HR spend on it, and whatever the claim does to next year's premium or pool contribution.</li>
+      </ul>
+      <p>We worked through the numbers in <a href="/blog/cost-of-workplace-assault-connecticut-employer">what a workplace assault costs a Connecticut employer</a>.</p>
+
+      <h2>What to do now</h2>
+      <ol>
+        <li><strong>Check the list.</strong> If you run a medical or dental office, an outpatient clinic, or an urgent care center, you are covered.</li>
+        <li><strong>Call an assault an assault.</strong> The higher benefit depends on the injury coming from an assault. Incident reports and comp claims should say what happened, and staff should report every incident, injury or not.</li>
+        <li><strong>Brief HR and payroll.</strong> Salary continues, the comp award comes off it, and the absence does not touch the employee's leave.</li>
+        <li><strong>Call your insurer or pool.</strong> Ask how they are handling these claims and what loss-prevention help they offer. Some include it with coverage.</li>
+        <li><strong>Find out where your assaults happen.</strong> It is usually a short list: the front desk, the waiting room, home visits, and one-on-one meetings with someone who is upset. Health care employers with 50 or more staff are already required to assess this every year under sections 19a-490q through 19a-490s; smaller ones are not, and tend to have nothing written down.</li>
+      </ol>
+      <p>We have separate posts on the two places this comes up most: <a href="/blog/front-desk-safety-medical-dental-offices-connecticut">the front desk</a> and <a href="/blog/home-visit-safety-connecticut-home-health-agencies">home visits</a>. If you want to know where your own organization stands, the free <a href="/assessment">security self-assessment</a> takes about 20 minutes.</p>
+      <p><em>This is general information, not legal advice. Read the act or ask your attorney or insurer about your situation.</em></p>
+    `,
+  },
+  {
     slug: "workplace-violence-risk-assessment",
     title: "What a Workplace Violence Risk Assessment Covers (and What OSHA Expects)",
     summary: "A workplace violence risk assessment identifies where staff are exposed to aggression from the public, clients, residents, or coworkers, by site and by role, and produces a written prevention plan with controls ranked by cost. OSHA has no general workplace violence standard, but it enforces the General Duty Clause against employers who knew of a recognized hazard and did not address it, and Connecticut requires health care employers with 50 or more staff to assess annually and keep a plan.",
