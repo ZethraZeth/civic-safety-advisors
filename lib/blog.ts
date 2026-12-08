@@ -426,7 +426,7 @@ export const recentPosts: BlogPost[] = [
       "What the assessment looks at, who needs one, what OSHA and Connecticut actually require, and what the finished document contains.",
     featuredImage: "/assets/images/blog/img-1.jpg",
     category: "emergency-preparedness",
-    publishedAt: "2026-11-10",
+    publishedAt: "2026-11-12",
     readTime: 9,
     faqs: [
       { question: "Does OSHA require a workplace violence risk assessment?", answer: "There is no general OSHA workplace violence standard. OSHA enforces the General Duty Clause (Section 5(a)(1)), which requires employers to keep the workplace free of recognized hazards likely to cause death or serious harm. Workplace violence counts as a recognized hazard when there is a history of incidents, industry data, or employee complaints, and OSHA has cited employers in health care, social services, and late-night retail on that basis. A documented assessment and plan is the main evidence that you addressed the hazard." },
@@ -466,7 +466,7 @@ export const recentPosts: BlogPost[] = [
       <h3>2. Exposure by place</h3>
       <p>Front desks and waiting areas (layout, escape route, line of sight, barriers), interview and meeting rooms (second exit, who sits where), parking and entrances (lighting, after-hours), and field locations (homes, vehicles, community sites). Most physical findings are layout and procedure, not construction.</p>
       <h3>3. Lone work and after-hours</h3>
-      <p>Who is alone, when, and whether anyone knows. Check-in procedures, duress signals, and what happens when a check-in is missed. This is the most common gap we find and the cheapest to close.</p>
+      <p>Who is alone, when, and whether anyone knows. Check-in procedures, duress signals, and what happens when a check-in is missed. This is a common gap and the cheapest to close.</p>
       <h3>4. History</h3>
       <p>Incident reports, near misses, staff survey responses, and the things people tell us that were never written down. The gap between reported incidents and what staff describe is itself a finding.</p>
       <h3>5. Current controls</h3>
@@ -504,12 +504,12 @@ export const recentPosts: BlogPost[] = [
   {
     slug: "access-control-for-commercial-buildings",
     title: "Access Control for Commercial Buildings: What to Install First",
-    summary: "Start access control with the things that cost nothing: one controlled entrance during business hours, a key and code register, and a visitor procedure. Then add electronic locks at the main entrance and the few interior doors that matter, and only then consider a full card or fob system. Most small commercial buildings get 80 percent of the benefit from the first two steps.",
+    summary: "Start access control with the things that cost nothing: one controlled entrance during business hours, a key and code register, and a visitor procedure. Then add electronic locks at the main entrance and the few interior doors that matter, and only then consider a full card or fob system. For many small commercial buildings the first two steps are enough.",
     excerpt:
       "The order to add access control in a small or mid-size commercial building, what each layer costs, and the mistakes that waste money.",
     featuredImage: "/assets/images/blog/img-2.jpg",
     category: "physical-security",
-    publishedAt: "2026-11-10",
+    publishedAt: "2026-11-06",
     readTime: 8,
     faqs: [
       { question: "How much does an access control system cost for a small commercial building?", answer: "A single electronic door with a keypad or fob reader, installed, runs about $1,500 to $4,000. A networked system covering four to eight doors with managed credentials typically costs $8,000 to $25,000 installed, plus $300 to $1,500 a year for software and support. Rekeying to a restricted key system for the same building is usually $1,000 to $5,000." },
@@ -517,14 +517,14 @@ export const recentPosts: BlogPost[] = [
       { question: "Should tenants have keys or fobs?", answer: "Fobs or cards for anything shared (main entrance, common areas), because they can be cancelled when someone leaves without rekeying. Keys are acceptable for individual suites if the building uses a restricted keyway that cannot be copied at a hardware store." },
     ],
     content: `
-      <p>Access control is the part of building security that most owners and property managers overspend on first and underuse afterward. A card reader on the front door does nothing if the side door is propped and the cleaning crew has a master key from 2014. This is the order that works for small and mid-size commercial buildings, including offices, medical and professional suites, mixed-use, and multi-tenant properties.</p>
+      <p>Access control is easy to overspend on and then underuse. A card reader on the front door does nothing if the side door is propped and the cleaning crew has a master key from 2014. This is the order that works for small and mid-size commercial buildings, including offices, medical and professional suites, mixed-use, and multi-tenant properties.</p>
 
       <h2>Layer 0: What costs nothing</h2>
       <ol>
-        <li><strong>One entrance during business hours.</strong> Every other exterior door locked from outside and alarmed or at least checked. Most buildings have three or four ways in and control one.</li>
+        <li><strong>One entrance during business hours.</strong> Every other exterior door locked from outside and alarmed or at least checked. Count the ways in; it is usually more than the one you control.</li>
         <li><strong>A key and code register.</strong> A single list of every key and code, who has it, and when it was issued. If you cannot produce this, you do not control access to the building, whatever hardware is on the doors.</li>
         <li><strong>A visitor procedure.</strong> Who signs in, who escorts, how deliveries and contractors are handled. Written, one page, followed.</li>
-        <li><strong>Door checks.</strong> Someone walks the exterior doors at close. Propped doors and failed latches are the most common access failure we find and cost nothing to fix.</li>
+        <li><strong>Door checks.</strong> Someone walks the exterior doors at close. Propped doors and failed latches are common access failures and cost nothing to fix.</li>
       </ol>
       <p>Do these before buying anything. They also reduce the size of the system you need.</p>
 
@@ -551,7 +551,7 @@ export const recentPosts: BlogPost[] = [
       <p>Cost: roughly $1,500 to $4,000 per door installed for standalone or small cloud-managed systems. Four doors on a managed cloud system is a common first project at $8,000 to $15,000. Interior suite doors can usually stay on restricted keys.</p>
 
       <h2>Layer 3: Full card access and integration</h2>
-      <p>A building-wide system with a reader on most doors, managed credentials, audit logs, and integration with video and alarms. Appropriate for larger buildings, high tenant turnover, regulated tenants (medical, financial), or when you need to prove who entered where. Expect $2,000 to $4,000 per door at scale, plus annual software. The most common mistake at this layer is buying the system before writing the rules: who gets access to what, who approves it, who removes it when someone leaves, and who reviews the logs. Without those, the audit trail is just storage.</p>
+      <p>A building-wide system with a reader on most doors, managed credentials, audit logs, and integration with video and alarms. Appropriate for larger buildings, high tenant turnover, regulated tenants (medical, financial), or when you need to prove who entered where. Expect $2,000 to $4,000 per door at scale, plus annual software. The most common mistake at this layer is buying the system before writing the rules: who gets access to what, who approves it, who removes it when someone leaves, and who reviews the logs. Without those, nobody uses the audit trail.</p>
 
       <h2>Mistakes that waste money</h2>
       <ul>
@@ -559,7 +559,7 @@ export const recentPosts: BlogPost[] = [
         <li><strong>No one owns credentials.</strong> Six months in, former tenants and employees still have working fobs.</li>
         <li><strong>Proprietary systems.</strong> Some vendors lock you into their hardware and their service plan. Ask what happens if you want to switch.</li>
         <li><strong>Ignoring the fire code.</strong> Egress doors must open freely from inside; locked-in configurations need fire marshal sign-off and often fail inspection. Involve the fire marshal before installation, not after.</li>
-        <li><strong>Buying for the incident you fear instead of the ones you have.</strong> Most commercial building incidents are theft by people who had legitimate access, tailgating, and propped doors. None of them are solved by a more expensive reader.</li>
+        <li><strong>Buying for the incident you fear instead of the ones you have.</strong> The usual incidents in a commercial building are theft by people who had legitimate access, tailgating, and propped doors. A more expensive reader solves none of them.</li>
       </ul>
 
       <h2>Rhode Island, Connecticut, New York, Massachusetts</h2>
@@ -577,7 +577,7 @@ export const recentPosts: BlogPost[] = [
       "What each one does, what each one costs over five years, and a decision table for houses of worship, schools, housing, and nonprofits.",
     featuredImage: "/assets/images/blog/img-4.jpg",
     category: "physical-security",
-    publishedAt: "2026-11-10",
+    publishedAt: "2026-11-03",
     readTime: 8,
     faqs: [
       { question: "Are security cameras cheaper than a security guard?", answer: "Over five years, almost always. A professionally installed 8-camera system with recording costs roughly $6,000 to $15,000 plus a few hundred dollars a year; one unarmed contract guard for 40 hours a week costs $60,000 to $85,000 a year in Connecticut. They do different jobs, though, so cheaper is not the same as sufficient." },
@@ -585,7 +585,7 @@ export const recentPosts: BlogPost[] = [
       { question: "Can cameras replace a security guard?", answer: "For after-hours coverage of an empty building, usually yes, especially paired with monitored alarms. For hours when people are present and an incident needs a response within minutes, no. Many organizations use cameras for the empty hours and a guard or trained staff for the occupied ones." },
     ],
     content: `
-      <p>This is the most common question we get from boards and property managers, and it is usually the wrong question. Guards and cameras do different jobs. The useful question is: what do you need to happen, and when?</p>
+      <p>Boards and property managers tend to ask this as an either-or question. It usually is not one. Guards and cameras do different jobs. The useful question is: what do you need to happen, and when?</p>
 
       <h2>What each one actually does</h2>
       <table>
@@ -617,7 +617,7 @@ export const recentPosts: BlogPost[] = [
         <tbody>
           <tr><td>Break-ins or vandalism after hours</td><td>Lighting, door hardware, monitored alarm, cameras</td><td>Nobody is there to protect; you need detection and evidence</td></tr>
           <tr><td>Unwanted visitors during services or school hours</td><td>Visitor procedure, trained greeters or staff, then a guard for peak hours</td><td>You need a person; cameras only record it</td></tr>
-          <tr><td>Aggressive people at a front desk or leasing office</td><td>Desk layout, a script and a signal for staff, panic button; guard only if incidents are frequent</td><td>Most incidents are resolved by trained staff; a guard is expensive for a weekly event</td></tr>
+          <tr><td>Aggressive people at a front desk or leasing office</td><td>Desk layout, a script and a signal for staff, panic button; guard only if incidents are frequent</td><td>Trained staff can resolve most of these; a guard is expensive for a weekly event</td></tr>
           <tr><td>Parking lot incidents</td><td>Lighting and cameras; guard or patrol only for specific event times</td><td>Outdoor cameras deter and identify; coverage is large and mostly empty</td></tr>
           <tr><td>Insurance or grant requirement</td><td>Read the requirement; it usually names cameras, access control, or training, not guards</td><td>Matching the requirement is cheaper than guessing</td></tr>
           <tr><td>A specific threat or recent incident</td><td>Guard or off-duty officer for a defined period, plus the fixes above</td><td>A person is the only thing that responds in minutes</td></tr>
@@ -627,7 +627,7 @@ export const recentPosts: BlogPost[] = [
       <h2>The order that usually works</h2>
       <ol>
         <li><strong>Fix what is free or cheap first.</strong> Doors that latch, keys accounted for, lights that work, one visitor entrance, staff who know what to do. These reduce what either a guard or a camera has to handle.</li>
-        <li><strong>Add cameras for the hours and places you cannot staff.</strong> Entrances, parking, and after-hours. Decide who checks footage and how often, or they are decoration.</li>
+        <li><strong>Add cameras for the hours and places you cannot staff.</strong> Entrances, parking, and after-hours. Decide who checks footage and how often, or nobody will look until after an incident.</li>
         <li><strong>Add a person for the hours when people are present and an incident would need a response in minutes.</strong> That can be a contract guard, an off-duty officer, or trained volunteers with a clear plan, depending on your risk and budget.</li>
       </ol>
       <p>If you skip to step 3, you pay the highest price for the narrowest coverage. Our free <a href="/assessment">security self-assessment</a> scores all three layers and tells you which one is weakest. If you decide a guard is the answer, read <a href="/blog/armed-vs-unarmed-security-guards">armed vs. unarmed</a> before you request quotes.</p>
@@ -641,7 +641,7 @@ export const recentPosts: BlogPost[] = [
       "The twelve clauses to check before signing with a security company, with the wording to ask for and the terms to strike.",
     featuredImage: "/assets/images/blog/img-5.jpg",
     category: "training-tips",
-    publishedAt: "2026-11-10",
+    publishedAt: "2026-10-28",
     readTime: 7,
     faqs: [
       { question: "What should be in a security guard contract?", answer: "Scope (hours, posts, locations), post orders as an attachment, licensing and registration of every officer, insurance with your organization as additional insured, a named supervisor and visit frequency, a replacement guarantee for no-shows, a dedicated-officer clause if you want the same person, incident reporting within a set time, use-of-force policy, pricing for holidays and short-notice changes, a 30-day cancellation right, and no automatic renewal." },
@@ -649,7 +649,7 @@ export const recentPosts: BlogPost[] = [
       { question: "Should the security company name us as additional insured?", answer: "Yes. Ask for a certificate of insurance showing general liability of at least $1 million per occurrence and workers' compensation, with your organization listed as additional insured, and require notice if coverage lapses." },
     ],
     content: `
-      <p>Most security contracts are written by the security company. They are not written to protect you. Before signing, check for these twelve items. Each one has cost a client money or coverage when it was missing.</p>
+      <p>Most security contracts are written by the security company. They are not written to protect you. Before signing, check for these twelve items. Each one matters when something goes wrong.</p>
 
       <h2>1. Scope: hours, posts, and locations</h2>
       <p>Every shift, with start and end times, days of the week, and the physical post. "Security services at the property" is not scope. If you have multiple buildings or entrances, name them. Add how changes are requested and how much notice is required.</p>
@@ -670,7 +670,7 @@ export const recentPosts: BlogPost[] = [
       <p>If the scheduled officer does not arrive, the company provides a replacement within a set time (one hour is common), and you are not billed for uncovered time. Add a credit for repeated failures. Without this clause, a no-show is your problem and you still get the invoice.</p>
 
       <h2>7. Dedicated officer, if you are paying for one</h2>
-      <p>If you want the same person every shift, say so, name them once assigned, and set what happens if they leave the company. Expect to pay a little more. Many clients assume they are getting a dedicated officer and discover a rotation on the second week.</p>
+      <p>If you want the same person every shift, say so, name them once assigned, and set what happens if they leave the company. Expect to pay a little more. Do not assume you are getting one. Without this clause the company can rotate whoever is available.</p>
 
       <h2>8. Incident reporting</h2>
       <p>Any incident reported to your named contact by phone immediately and in writing within 24 hours, on a form you have seen. Daily activity logs available on request. You own the reports. This matters for insurance claims, police follow-up, and knowing whether the post is doing anything.</p>
@@ -699,15 +699,15 @@ export const recentPosts: BlogPost[] = [
       "The real differences in cost, liability, licensing, and what each can do, plus the questions to answer before choosing armed security.",
     featuredImage: "/assets/images/blog/img-6.jpg",
     category: "physical-security",
-    publishedAt: "2026-11-10",
+    publishedAt: "2026-10-22",
     readTime: 7,
     faqs: [
       { question: "How much more does an armed security guard cost?", answer: "In Connecticut, roughly $12 to $25 more per hour for contract armed guards ($40 to $65 versus $28 to $40 unarmed), driven by higher pay, insurance, and training. For a 40-hour weekly post that is $25,000 to $50,000 more per year." },
       { question: "What does an armed guard need in Connecticut?", answer: "Be at least 21, hold a Connecticut pistol permit, hold the standard Security Officer Identification Card, and hold a separate armed endorsement (blue card) from DESPP, which requires an 8-hour firearms course and an annual refresher. The company must also carry insurance that covers armed services." },
-      { question: "Should a church or synagogue have armed security?", answer: "Some do, usually after a specific threat or because of their risk profile. Before deciding, answer what the guard would be expected to do, whether your insurer covers it, whether the congregation supports it, and whether the basics (locked doors, a visitor process, trained greeters, an emergency plan) are already in place. An armed guard without those is an expensive single point of failure." },
+      { question: "Should a church or synagogue have armed security?", answer: "Some do, usually after a specific threat or because of their risk profile. Before deciding, answer what the guard would be expected to do, whether your insurer covers it, whether the congregation supports it, and whether the basics (locked doors, a visitor process, trained greeters, an emergency plan) are already in place. An armed guard without those costs a lot and depends on one person being in the right place." },
     ],
     content: `
-      <p>Armed security is the first thing many boards ask about after a news event and the last thing we usually recommend. Not because it is never right, but because it is a decision with costs and consequences that most organizations have not worked through. Here is how to work through it.</p>
+      <p>Boards often ask about armed security after a news event. Sometimes it is the right answer. It also carries costs and consequences that need to be worked through before the decision, and this post goes through them.</p>
 
       <h2>What an unarmed guard can do</h2>
       <ul>
@@ -738,8 +738,8 @@ export const recentPosts: BlogPost[] = [
 
       <h2>Five questions to answer before going armed</h2>
       <ol>
-        <li><strong>What specifically would the guard be expected to do with the weapon, and when?</strong> If the answer is "respond to an active shooter," ask how often the guard will be on post during your occupied hours, where they will be standing, and whether they can reach the point of entry in time. A guard at the wrong door is no guard.</li>
-        <li><strong>Are the basics already in place?</strong> Locked and latching doors, one controlled entrance during occupied hours, a visitor procedure, trained greeters or staff, an emergency plan people have practiced. Armed security added on top of open doors and no plan is an expensive single point of failure.</li>
+        <li><strong>What specifically would the guard be expected to do with the weapon, and when?</strong> If the answer is "respond to an active shooter," ask how often the guard will be on post during your occupied hours, where they will be standing, and whether they can reach the point of entry in time. A guard at the wrong door will not get there in time.</li>
+        <li><strong>Are the basics already in place?</strong> Locked and latching doors, one controlled entrance during occupied hours, a visitor procedure, trained greeters or staff, an emergency plan people have practiced. Armed security added on top of open doors and no plan costs a lot and depends on one person being in the right place.</li>
         <li><strong>Does your insurer know, and does the policy cover it?</strong> Ask in writing. Some carriers require notice; some exclude armed security entirely; some require the contractor's insurance to meet specific limits.</li>
         <li><strong>Does your community support it?</strong> Congregations, parents, and residents have strong views. A decision made by three board members and announced afterward creates its own problem.</li>
         <li><strong>Is an off-duty police officer the better version?</strong> For worship services and events, many Connecticut towns allow hiring off-duty officers. They are armed, fully trained, covered by the department's policies, and known to the responding officers. The hourly rate is higher but the hours are usually few.</li>
