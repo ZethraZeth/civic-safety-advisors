@@ -38,7 +38,7 @@ export const recentPosts: BlogPost[] = [
     summary: "A Connecticut working group is studying whether providers should report patient violence through the State-wide Health Information Exchange so that other providers are alerted before a visit. Its report is due to the legislature by January 1, 2027; nothing is required of providers yet, and a practice can put the same protection in its own records now.",
     excerpt:
       "What the working group was asked to study, the questions any flagging system has to answer, and how to set up a safety flag in your own practice without waiting for the state.",
-    featuredImage: "/assets/images/blog/img-2.jpg",
+    featuredImage: "/assets/images/blog/nurses-hospital-corridor.jpg",
     category: "industry-news",
     publishedAt: "2026-12-08",
     readTime: 5,
@@ -92,7 +92,7 @@ export const recentPosts: BlogPost[] = [
     summary: "Starting July 1, 2027, when a covered Connecticut building changes security guard companies, the new company must offer jobs to the outgoing company's guards and keep them for at least 90 days. The building owner or manager must give written notice at least 15 days before the change, so a contractor switch has to be planned further ahead.",
     excerpt:
       "Which buildings are covered, the notice and job-offer deadlines, the penalties, and what to do about a guard contract that is not working.",
-    featuredImage: "/assets/images/blog/img-5.jpg",
+    featuredImage: "/assets/images/blog/security-guard-at-entrance.jpg",
     category: "industry-news",
     publishedAt: "2026-12-04",
     readTime: 7,
@@ -157,7 +157,7 @@ export const recentPosts: BlogPost[] = [
     summary: "An assault on an employee costs the employer workers' compensation, salary, shift coverage, management time, and usually higher insurance costs later. For Connecticut health care providers and school districts the bill went up on October 1, 2026, when assault claims began paying 100% of average weekly earnings with no weekly cap.",
     excerpt:
       "Where the costs land, who pays each one, a worksheet for estimating a single incident, and a worked example.",
-    featuredImage: "/assets/images/blog/img-6.jpg",
+    featuredImage: "/assets/images/blog/bills-and-cash.jpg",
     category: "emergency-preparedness",
     publishedAt: "2026-12-01",
     readTime: 6,
@@ -223,7 +223,7 @@ export const recentPosts: BlogPost[] = [
     summary: "Home health aides and nurses work alone in homes the agency does not control, and since October 1, 2026 Connecticut pays them 100% of average weekly earnings in workers' compensation when they are assaulted on the job. A written home-visit protocol with intake screening, check-ins, and a missed-check-out procedure is the main protection for staff and for the agency.",
     excerpt:
       "Screening questions to ask before the first visit, what staff should do during it, and a timed procedure for when someone does not check out.",
-    featuredImage: "/assets/images/blog/img-3.jpg",
+    featuredImage: "/assets/images/blog/home-health-visit.jpg",
     category: "training-tips",
     publishedAt: "2026-11-25",
     readTime: 6,
@@ -287,7 +287,7 @@ export const recentPosts: BlogPost[] = [
     summary: "Front-desk staff at Connecticut medical and dental offices are now covered by the state's higher workers' compensation benefit for employees assaulted at work, in effect since October 1, 2026. The front desk is where an upset patient or family member meets staff first, and most of what makes it safer is layout and procedure.",
     excerpt:
       "Why receptionists and check-in staff are covered by the new law, a layout checklist, six procedures every office should have, and what to say to an upset patient.",
-    featuredImage: "/assets/images/blog/img-1.jpg",
+    featuredImage: "/assets/images/blog/medical-front-desk.jpg",
     category: "training-tips",
     publishedAt: "2026-11-20",
     readTime: 6,
@@ -359,7 +359,7 @@ export const recentPosts: BlogPost[] = [
     summary: "Since October 1, 2026, Connecticut workers' compensation pays health care workers and school staff who cannot work after an on-the-job assault 100% of their average weekly earnings, with no weekly cap. Full salary continues while they are out, and the absence cannot be charged to sick, vacation, or personal leave.",
     excerpt:
       "Who is covered, what an injured employee receives, who pays for it, and five things an employer should do now.",
-    featuredImage: "/assets/images/blog/img-4.jpg",
+    featuredImage: "/assets/images/blog/bandaging-hand.jpg",
     category: "industry-news",
     publishedAt: "2026-11-17",
     readTime: 7,
@@ -424,7 +424,7 @@ export const recentPosts: BlogPost[] = [
     summary: "A workplace violence risk assessment identifies where staff are exposed to aggression from the public, clients, residents, or coworkers, by site and by role, and produces a written prevention plan with controls ranked by cost. OSHA has no general workplace violence standard, but it enforces the General Duty Clause against employers who knew of a recognized hazard and did not address it, and Connecticut requires health care employers with 50 or more staff to assess annually and keep a plan.",
     excerpt:
       "What the assessment looks at, who needs one, what OSHA and Connecticut actually require, and what the finished document contains.",
-    featuredImage: "/assets/images/blog/img-1.jpg",
+    featuredImage: "/assets/images/blog/inspection-checklist.jpg",
     category: "emergency-preparedness",
     publishedAt: "2026-11-12",
     readTime: 9,
@@ -507,7 +507,7 @@ export const recentPosts: BlogPost[] = [
     summary: "Start access control with the things that cost nothing: one controlled entrance during business hours, a key and code register, and a visitor procedure. Then add electronic locks at the main entrance and the few interior doors that matter, and only then consider a full card or fob system. For many small commercial buildings the first two steps are enough.",
     excerpt:
       "The order to add access control in a small or mid-size commercial building, what each layer costs, and the mistakes that waste money.",
-    featuredImage: "/assets/images/blog/img-2.jpg",
+    featuredImage: "/assets/images/blog/access-card-reader.jpg",
     category: "physical-security",
     publishedAt: "2026-11-06",
     readTime: 8,
@@ -575,7 +575,7 @@ export const recentPosts: BlogPost[] = [
     summary: "Cameras record and, if someone is watching, alert; a guard deters, observes, and acts, but only while on post. For most small organizations the right order is doors and lighting first, then cameras for coverage you cannot staff, then a guard for the specific hours and situations where a person needs to be present.",
     excerpt:
       "What each one does, what each one costs over five years, and a decision table for houses of worship, schools, housing, and nonprofits.",
-    featuredImage: "/assets/images/blog/img-4.jpg",
+    featuredImage: "/assets/images/blog/security-cameras-on-pole.jpg",
     category: "physical-security",
     publishedAt: "2026-11-03",
     readTime: 8,
@@ -639,7 +639,7 @@ export const recentPosts: BlogPost[] = [
     summary: "A security guard contract should spell out the hours and posts covered, the post orders, the named supervisor, replacement for no-shows, insurance with you as additional insured, incident reporting deadlines, and a 30-day cancellation right. If any of these are missing, you are buying hours, not a service.",
     excerpt:
       "The twelve clauses to check before signing with a security company, with the wording to ask for and the terms to strike.",
-    featuredImage: "/assets/images/blog/img-5.jpg",
+    featuredImage: "/assets/images/blog/signing-contract.jpg",
     category: "training-tips",
     publishedAt: "2026-10-28",
     readTime: 7,
@@ -697,7 +697,7 @@ export const recentPosts: BlogPost[] = [
     summary: "Unarmed guards are the right choice for most houses of worship, schools, housing, and nonprofits: they deter, observe, de-escalate, and call police, at lower cost and lower liability. Armed guards make sense when there is a specific, credible threat, when the site holds something worth a violent attempt, or when your insurer or a grant condition requires it, and only with the training and policies to match.",
     excerpt:
       "The real differences in cost, liability, licensing, and what each can do, plus the questions to answer before choosing armed security.",
-    featuredImage: "/assets/images/blog/img-6.jpg",
+    featuredImage: "/assets/images/blog/uniformed-officers-at-door.jpg",
     category: "physical-security",
     publishedAt: "2026-10-22",
     readTime: 7,
@@ -1092,7 +1092,7 @@ export const recentPosts: BlogPost[] = [
     title: "5 Security Priorities Every House of Worship Should Address",
     excerpt:
       "A practical starting point: the five areas that most often drive risk and quick wins.",
-    featuredImage: "/assets/images/blog/img-2.jpg",
+    featuredImage: "/assets/images/blog/brick-synagogue-stained-glass.jpg",
     category: "houses-of-worship",
     publishedAt: "2025-01-15",
     readTime: 6,
@@ -1181,7 +1181,7 @@ export const recentPosts: BlogPost[] = [
     summary: "To hire security guards, first write down what the guard is there to do, then choose between a licensed contract company and a direct hire, verify Connecticut licensing and insurance, and put post orders and reporting in a written agreement. Expect to pay roughly $28 to $40 per hour for an unarmed contract guard in Connecticut and $40 to $65 for armed.",
     excerpt:
       "A checklist for hiring security guards: what to decide first, what to verify, what it costs in Connecticut, and the questions that separate a good company from a bad one.",
-    featuredImage: "/assets/images/blog/img-3.jpg",
+    featuredImage: "/assets/images/blog/interview-reviewing-resume.jpg",
     category: "training-tips",
     publishedAt: "2025-01-10",
     updatedAt: "2026-11-10",
@@ -1305,7 +1305,7 @@ export const recentPosts: BlogPost[] = [
     title: "Creating an Emergency Response Plan: Where to Start",
     excerpt:
       "A step-by-step approach for organizations that need a plan but don't know how to begin.",
-    featuredImage: "/assets/images/blog/img-1.jpg",
+    featuredImage: "/assets/images/blog/exit-sign-hallway.jpg",
     category: "emergency-preparedness",
     publishedAt: "2025-01-05",
     readTime: 7,
