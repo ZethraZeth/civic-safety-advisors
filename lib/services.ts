@@ -404,8 +404,36 @@ export const services: Service[] = [
       "After-action review and improvement"
     ],
     relatedServices: ["staff-training", "emergency-response-plans"]
+  },
+
+  // GRANT SUPPORT (listed under Strategy & Coordination)
+  {
+    slug: "security-grant-application-support",
+    answer: "Security grant application support prepares the material a Nonprofit Security Grant Program application asks for: the site-specific vulnerability assessment, the threat and vulnerability narrative, the budget lines, and complete answers for the self-assessment survey. Your organization registers, certifies, and files the application. We prepare the documents for a flat fee that does not depend on an award.",
+    title: "Security Grant Application Support",
+    shortDescription: "The vulnerability assessment, narrative, and budget for a federal or Connecticut Nonprofit Security Grant application, prepared so your team can file it.",
+    fullDescription: "The federal Nonprofit Security Grant Program and Connecticut's state program both require a written vulnerability assessment, and both ask you to connect every item you request to a documented threat or weakness. We walk the site, write the assessment, and turn the findings into the pieces the application needs: a narrative, a budget with one line per item, and a list of what each grant will and will not pay for. Your organization stays the applicant. You register in the state's EM Grants system, certify the answers, and submit. Neither grant pays for application help or for the assessment, so this is paid from your own funds, and no one can promise an award. The work is most useful when it starts before a round opens, because the 2026 federal window in Connecticut was about three weeks.",
+    icon: "FileText",
+    category: "strategy",
+    deliverables: [
+      "Written, site-specific vulnerability assessment that meets the federal and Connecticut requirement, one per building",
+      "Threat and vulnerability narrative drafted to each application's format and length limits",
+      "Budget lines for each recommended item with a description, quantity, and estimated unit price",
+      "A marked list showing which recommendations the federal grant covers, which the state grant covers, and which neither covers",
+      "Prepared answers for the online security self-assessment survey, for your staff to review and certify",
+      "A registration checklist: EM Grants account, Unique Entity ID from SAM.gov, mission statement on letterhead, and proof of 501(c)(3) status"
+    ],
+    process: [
+      "Eligibility check: 501(c)(3) status, who owns the building, past awards, and how many addresses",
+      "Site visit and review of incidents, threats, and existing procedures",
+      "Written vulnerability assessment",
+      "Draft narrative, budget lines, and survey answers",
+      "Review with your team, then you file the application in EM Grants"
+    ],
+    relatedServices: ["threat-vulnerability-assessment", "physical-security-review", "video-systems-review"]
   }
 ];
+
 
 // Filtered lists for homepage - lead with strategy, mix of policy/physical/emergency (exclude active shooter)
 export const homeServices = [

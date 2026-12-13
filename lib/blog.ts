@@ -33,6 +33,118 @@ export interface BlogPost {
 
 export const recentPosts: BlogPost[] = [
   {
+    slug: "prepare-connecticut-nonprofit-security-grant-next-round",
+    title: "How to Prepare for the Next Connecticut Nonprofit Security Grant Round",
+    summary: "No round of the state or federal Nonprofit Security Grant Program is open in Connecticut right now, and the 2026 federal window lasted about three weeks. An organization can finish the registrations, the vulnerability assessment, the vendor quotes, and most of the writing before the next notice comes out.",
+    excerpt:
+      "What to do now for the state CT-NSGP and the federal NSGP: EM Grants and SAM.gov registration step by step, the documents to gather, the assessment, quotes, and what has to wait for the notice.",
+    featuredImage: "/assets/images/blog/img-2.jpg",
+    category: "industry-news",
+    publishedAt: "2026-12-12",
+    readTime: 6,
+    faqs: [
+      { question: "When does the next Connecticut Nonprofit Security Grant round open?", answer: "No date has been announced. The state program opens when the State Bond Commission releases money, which last happened on June 9, 2026. FEMA has not published fiscal year 2027 dates for the federal program. To hear when either one opens, email DEMHS.CT-NSGP@ct.gov and DEMHS.NSGP-S@ct.gov and ask to join the distribution lists." },
+      { question: "Does a Connecticut nonprofit need a SAM.gov registration to apply?", answer: "The state CT-NSGP does not require a Unique Entity ID. The federal NSGP does: FEMA's fiscal year 2026 notice calls for a Unique Entity ID, an EIN, and an active SAM.gov registration, while FEMA's earlier guides for nonprofit subapplicants asked only for the ID. Get the ID now, since it is free, and ask DEMHS whether it wants the full registration for the next round." },
+      { question: "Who can write the vulnerability assessment for the grant?", answer: "For the federal program, the Connecticut Division of Emergency Management and Homeland Security accepts a written assessment from within the past three years by local law enforcement or a security contractor, or the printed result of the CISA self-assessment. The state program also requires a written assessment as an upload." },
+      { question: "Does the grant pay for the assessment or for help with the application?", answer: "Plan to pay for both yourself. Pre-award costs are not reimbursed under the federal program, and the state program reimburses security improvements to the building, not administrative costs." },
+    ],
+    content: `
+      <p>Both Nonprofit Security Grant programs in Connecticut are closed. The state round stopped taking applications on September 14, 2026, and the federal round closed here on July 15, 2026. Neither has a date for the next one, which makes this the time to prepare.</p>
+      <p>Timing is the reason. FEMA posted the 2026 federal notice on June 24, and Connecticut applications were due July 15. Three weeks is not enough time to get a site assessed, collect quotes, register in two systems, and write the application.</p>
+
+      <h2>Decide which program you are preparing for</h2>
+      <p>You can apply to both, but not for the same item. Our <a href="/connecticut-nonprofit-security-grant">Connecticut grant guide</a> compares them in full. The differences that affect preparation are these.</p>
+      <table>
+        <thead><tr><th></th><th>State CT-NSGP</th><th>Federal NSGP</th></tr></thead>
+        <tbody>
+          <tr><td>Building</td><td>You must own it</td><td>Owned or leased</td></tr>
+          <tr><td>Maximum</td><td>$50,000 per site</td><td>$200,000 per site, up to three sites</td></tr>
+          <tr><td>Unique Entity ID from SAM.gov</td><td>Not required</td><td>Required</td></tr>
+          <tr><td>Main written piece</td><td>Threat and vulnerability narrative typed into the application</td><td>Investment Justification form, one per site</td></tr>
+          <tr><td>Other required pieces</td><td>Online self-assessment survey, written vulnerability assessment, budget by building</td><td>Online self-assessment survey, written vulnerability assessment, mission statement on letterhead</td></tr>
+          <tr><td>Opens when</td><td>The State Bond Commission releases funds</td><td>FEMA publishes its annual notice</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Registrations to finish now</h2>
+      <h3>EM Grants (both programs)</h3>
+      <p>Connecticut takes both applications through its EM Grants system at <a href="https://emgrants.despp.ct.gov">emgrants.despp.ct.gov</a>.</p>
+      <ol>
+        <li>Choose the person who will file. Use an email address the organization controls, so the account does not leave with a volunteer.</li>
+        <li>Register the organization on the EM Grants site.</li>
+        <li>Wait for the state to approve the account. Allow a few days.</li>
+        <li>Log in once to confirm the account works. When a round opens, the state program appears as SSBF and the federal program as NSGP-S.</li>
+      </ol>
+      <p>Questions about the system go to DEMHS.EMgrants@ct.gov.</p>
+
+      <h3>SAM.gov Unique Entity ID (federal program)</h3>
+      <p>The Unique Entity ID is a 12-character identifier that the federal government assigns through <a href="https://sam.gov">SAM.gov</a>. It is free. Sites that charge a fee to obtain one are not the government.</p>
+      <ol>
+        <li>Create a Login.gov account. SAM.gov uses it for sign-in.</li>
+        <li>Sign in at SAM.gov and choose to get a Unique Entity ID. SAM.gov offers the ID alone or a full entity registration.</li>
+        <li>Enter the legal name and physical address exactly as they appear on your IRS and state records. A mismatch can send the request to manual review, where you are asked to upload documents.</li>
+        <li>Save the ID where the next treasurer or administrator can find it.</li>
+      </ol>
+      <p>Whether you also need the full, active registration is something to ask the state. FEMA's <a href="https://www.fema.gov/grants/preparedness/nonprofit-security">fiscal year 2026 notice</a> says organizations must have a Unique Entity ID, an EIN, and an active SAM registration, and warns that registration can take several weeks. FEMA's earlier guides for nonprofit subapplicants said the ID was enough. Email DEMHS.NSGP-S@ct.gov and ask which applies to Connecticut subapplicants. If you do register, the registration has to be renewed every year.</p>
+
+      <h2>Documents to gather</h2>
+      <ul>
+        <li>IRS determination letter showing 501(c)(3) status. Houses of worship that never applied for one should ask the state what it accepts instead.</li>
+        <li>EIN.</li>
+        <li>Proof of who owns the building and the land. The state program requires ownership at application and through the end of the project.</li>
+        <li>The year each building was built. Per the state's 2026 program webinar, a building more than 50 years old needs a historic preservation review after an award.</li>
+        <li>The street address of each building. The state caps awards per address.</li>
+        <li>Any past state or federal security grant awards, with years and amounts.</li>
+        <li>For the federal program, a mission statement on letterhead.</li>
+      </ul>
+
+      <h2>Keep a threat and incident file</h2>
+      <p>Both applications ask what threats the organization faces. The answer is stronger with dates and documents. Start one folder and add to it as things happen:</p>
+      <ul>
+        <li>Police reports and case numbers</li>
+        <li>Threatening letters, emails, voicemails, and social media posts, saved as received</li>
+        <li>Vandalism, trespassing, and break-ins, with photos and repair invoices</li>
+        <li>Insurance claims</li>
+        <li>Incidents at similar organizations nearby</li>
+      </ul>
+
+      <h2>Get the vulnerability assessment done</h2>
+      <p>Both programs require a written assessment of the specific site. For the federal program it must be from the past three years. Connecticut accepts one from local police or a security contractor, or the printed result of the CISA Houses of Worship Security Self-Assessment, which is linked inside the application.</p>
+      <p>Whoever writes it, ask for each finding in the same form: the weakness, the fix, and a rough cost. Those three things become your narrative and your budget lines. Ask for every eligible fix to be listed. The state's 2026 webinar said items cannot be added after an award.</p>
+      <p>The online self-assessment survey inside the application is a separate step. The state ranks applications on demonstrated need, so answer every question fully for each building.</p>
+
+      <h2>Collect quotes</h2>
+      <p>The budget needs a description, a quantity, and a unit price for each item. Get quotes ahead of time so the budget is ready when a round opens.</p>
+      <ul>
+        <li>Ask for cameras that comply with the National Defense Authorization Act. The state's 2026 webinar listed that as a condition for surveillance cameras.</li>
+        <li>Keep each quote tied to one building.</li>
+        <li>Both programs reimburse you after you pay. Check that the organization can carry the cost. In 2026 the state offered an advance of up to 50% with signed vendor contracts.</li>
+      </ul>
+
+      <h2>Write what you can before the notice</h2>
+      <table>
+        <thead><tr><th>Can be drafted now</th><th>Has to wait for the notice</th></tr></thead>
+        <tbody>
+          <tr><td>Description of the organization, the site, and who uses it</td><td>The current year's forms and templates</td></tr>
+          <tr><td>Threats and incidents, from your file</td><td>Length limits and any new questions</td></tr>
+          <tr><td>Vulnerabilities, from the assessment</td><td>The deadline</td></tr>
+          <tr><td>The project and its budget</td><td>Any change to what is eligible</td></tr>
+          <tr><td>A timeline with milestones</td><td>The survey link</td></tr>
+        </tbody>
+      </table>
+      <p>In 2026 the state application allowed 8,000 characters each for threats and vulnerabilities. Write to that length now and trim later if the limit changes.</p>
+
+      <h2>First-time applicants</h2>
+      <p>If your organization has never received an award, say so clearly in the application. FEMA's 2026 notice added 15 points for organizations that had never received federal NSGP funding. The state said in its 2026 webinar that first-time applicants get priority.</p>
+
+      <h2>How to hear when a round opens</h2>
+      <p>Email DEMHS.CT-NSGP@ct.gov for the state program and DEMHS.NSGP-S@ct.gov for the federal program, and ask to be added to each distribution list. The state's <a href="https://portal.ct.gov/demhs/grants/nonprofit-security-grant-program-overview/connecticut-nonprofit-security-grant-program">program page</a> posts updates as well.</p>
+
+      <h2>Where to start</h2>
+      <p>Register in EM Grants and request the Unique Entity ID this week. Both are free. Then take our <a href="/assessment">free security self-assessment</a>, which takes about 20 minutes and gives you a first list of weaknesses to work from. If you want the written assessment, the narrative, and the budget prepared for you, that is our <a href="/services/security-grant-application-support">security grant application support</a>. Houses of worship can also read our <a href="/blog/5-security-priorities-houses-of-worship">five security priorities</a> for an idea of what an assessor looks at first.</p>
+    `,
+  },
+  {
     slug: "flagging-violent-patients-connecticut-working-group",
     title: "Flagging Patients With a History of Violence: What Connecticut Is Studying",
     summary: "A Connecticut working group is studying whether providers should report patient violence through the State-wide Health Information Exchange so that other providers are alerted before a visit. Its report is due to the legislature by January 1, 2027; nothing is required of providers yet, and a practice can put the same protection in its own records now.",
