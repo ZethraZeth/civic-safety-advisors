@@ -33,6 +33,76 @@ export interface BlogPost {
 
 export const recentPosts: BlogPost[] = [
   {
+    slug: "how-to-get-security-assessment-connecticut-free-paid-options",
+    title: "How to Get a Security Assessment in Connecticut: Free and Paid Options Compared",
+    summary: "A Connecticut organization can get a security assessment from an online self-assessment, its local police department, a federal CISA advisor, a community security program, an equipment vendor, or an independent consultant. The free options cost nothing but run on the provider's schedule and scope, so start with a self-assessment today and hire a consultant when you need a full written report by a set date.",
+    excerpt:
+      "Six ways to get a security assessment in Connecticut, what each one costs and produces, how to request the free ones, and how to tell when a free assessment is enough.",
+    featuredImage: "/assets/images/blog/inspection-checklist.jpg",
+    category: "physical-security",
+    publishedAt: "2026-12-24",
+    readTime: 5,
+    faqs: [
+      { question: "Can I get a security assessment for free in Connecticut?", answer: "Yes. You can complete an online self-assessment yourself, ask your local police department whether it offers security surveys, or ask the federal Cybersecurity and Infrastructure Security Agency (CISA) for a visit from a Protective Security Advisor. Jewish organizations can also ask their Jewish Federation about its security advisor. The free options differ in depth and in how soon someone can come." },
+      { question: "How long does it take to get a free security assessment?", answer: "A self-assessment can be done the same day. For a police or CISA visit, none of the providers we checked publishes a wait time, and scheduling depends on the workload of the officer or advisor who covers your area. Ask for a visit date and a report date when you make the request, and make the request well ahead of any grant deadline." },
+      { question: "Does a free assessment count for the Nonprofit Security Grant Program?", answer: "It can. For the federal program, Connecticut accepts a written assessment from the past three years by local law enforcement or a security contractor, or the printed result of the CISA Houses of Worship Security Self-Assessment. The state program also requires a written assessment. Confirm the current rules with the Division of Emergency Management and Homeland Security when a round opens." },
+      { question: "What should a security assessment report include?", answer: "A description of the site and how it is used, the threats that apply to it, each weakness found, a recommended fix for each weakness, a rough cost, and a priority order. A report in that form can be handed to a board, an insurer, or a grant reviewer without being rewritten." },
+    ],
+    content: `
+      <p>There is more than one way to get a security assessment in Connecticut, and several of them are free. They differ in who does the work, how deep it goes, what you receive in writing, and how soon it can happen. Here are the options in the order we would try them.</p>
+
+      <h2>The options side by side</h2>
+      <table>
+        <thead><tr><th>Option</th><th>Cost</th><th>Who does the work</th><th>What you get</th><th>How soon</th></tr></thead>
+        <tbody>
+          <tr><td>Online self-assessment</td><td>Free</td><td>You</td><td>Scores and a list of fixes based on your answers</td><td>Today</td></tr>
+          <tr><td>Local police security survey</td><td>Free where offered</td><td>A crime prevention or community officer</td><td>A walk-through and advice, sometimes in writing</td><td>Depends on the department</td></tr>
+          <tr><td>CISA Protective Security Advisor</td><td>Free</td><td>A federal advisor assigned to the region</td><td>A short report of strengths, weaknesses, and options</td><td>Depends on the advisor's schedule</td></tr>
+          <tr><td>Community security program</td><td>Ask</td><td>A security advisor serving one community</td><td>Varies by program</td><td>Ask</td></tr>
+          <tr><td>Equipment vendor or installer</td><td>Often free</td><td>A salesperson or technician</td><td>A proposal for that vendor's products</td><td>Often fast</td></tr>
+          <tr><td>Independent consultant</td><td>Paid</td><td>A consultant you hire</td><td>A full written report to an agreed scope</td><td>A date you agree on</td></tr>
+        </tbody>
+      </table>
+
+      <h2>1. Start with a self-assessment</h2>
+      <p>A self-assessment costs nothing and can be finished in one sitting. Our <a href="/assessment">free security self-assessment</a> takes about 20 minutes and about 25 questions. It scores eight areas and shows your ten highest-priority fixes as soon as you finish. CISA publishes a <a href="https://www.cisa.gov/protecting-houses-worship">Houses of Worship Security Self-Assessment</a> as well.</p>
+      <p>The limit is that a self-assessment records what you believe about your building. Nobody has walked it. Use the result to decide what to ask the next person, and bring it to any visit that follows.</p>
+
+      <h2>2. Ask your local police department</h2>
+      <p>Some Connecticut departments offer free security surveys, and the offer varies by town. Glastonbury, for example, lists <a href="https://glastonburyct.gov/departments/department-directory-i-z/police/safety-prevention-programs/crime-prevention-assessments">free crime prevention assessments</a> for residents and businesses that cover lighting, visibility, doors, windows, locks, and alarm systems. Some towns describe home inspections only.</p>
+      <p>Call the non-emergency number and ask for the crime prevention or community outreach officer. Ask three things: whether the department assesses organizations as well as homes, whether you will receive anything in writing, and when someone can come. Even without a formal survey, the visit introduces your building to the officers who would respond to it.</p>
+
+      <h2>3. Ask CISA for a Protective Security Advisor visit</h2>
+      <p>CISA is the federal Cybersecurity and Infrastructure Security Agency. Its Protective Security Advisors conduct the <a href="https://www.cisa.gov/resources-tools/services/security-assessment-first-entry">Security Assessment at First Entry</a>, known as SAFE. CISA describes it as free and built for facilities with little or no security program, such as houses of worship, schools, and community facilities. The assessment is designed to be completed, report included, in under two hours. The report lists what you already do well, the weaknesses found, and voluntary options for each.</p>
+      <p>To request one, contact the advisor for your area through the <a href="https://www.cisa.gov/region-1">CISA Region 1</a> office, which covers Connecticut, at CISARegion1@cisa.dhs.gov. A two-hour visit is a good first look. It does not produce cost estimates, vendor quotes, or a grant narrative.</p>
+
+      <h2>4. Check for a program that serves your community</h2>
+      <p>Jewish organizations in Connecticut should ask their Jewish Federation. The Jewish Federation of Greater New Haven, working with the Secure Community Network, has a regional security advisor who conducts facility assessments, trains staff, and advises on grant applications. The Federation <a href="https://jewishnewhaven.org/press-releases/our-regional-security-initiative-year-one">reported 43 facility assessments</a> in the program's first full year.</p>
+      <p>Other organizations can ask their denomination, their national association, and their insurance agent whether a similar service comes with membership or with the policy.</p>
+
+      <h2>5. Be careful with a vendor's free assessment</h2>
+      <p>Camera, alarm, and access control companies often walk a building for free. What you receive is a proposal for the equipment that company sells. That is useful once you know what you need. It is a poor way to find out what you need, because the answer will tend to be equipment, and many fixes are procedures, door hardware, or lighting.</p>
+
+      <h2>6. Hire an independent consultant</h2>
+      <p>A paid assessment is the same kind of work as the free visits, with more time on site and a longer report. A consultant walks the site, interviews staff, reviews procedures and incident history, and writes up each weakness with a fix, a rough cost, and a priority. You set the scope, the visit date, and the report date in the agreement. Look for one who does not sell equipment or guard services. We do not sell either.</p>
+
+      <h2>When a free assessment is enough, and when it is not</h2>
+      <p>For one small building with no deadline, a self-assessment followed by a police or CISA visit may be all you need this year. Consider paying for an assessment when one of these is true:</p>
+      <ul>
+        <li>You need the written report by a date, such as a board meeting, an insurance renewal, or a grant round. The 2026 federal Nonprofit Security Grant window in Connecticut lasted about three weeks.</li>
+        <li>You asked for a free visit and have no date yet.</li>
+        <li>You have several buildings, or staff who work in the community, and need more than a two-hour review.</li>
+        <li>You need costs, a budget, and a narrative for a grant application or a capital request.</li>
+        <li>Nobody on staff has the time to do the self-assessment or to turn a list of findings into finished work.</li>
+        <li>You want one person who learns your organization and stays with you through the fixes.</li>
+      </ul>
+      <p>The options also work together. A CISA or police visit and a paid assessment do not cancel each other, and a consultant can start from whatever the free visit found.</p>
+
+      <h2>Where to start</h2>
+      <p>Take the <a href="/assessment">free self-assessment</a> today, then call your police department and email CISA so both requests are already made. If you would prefer not to do it yourself, the free options do not go far enough, or you cannot wait for a date, our <a href="/services/threat-vulnerability-assessment">threat and vulnerability assessment</a> is the paid version, with the visit and report dates agreed before we start. For grant timing, read <a href="/blog/prepare-connecticut-nonprofit-security-grant-next-round">how to prepare for the next Connecticut security grant round</a>. Houses of worship can see what an assessor looks at first in our <a href="/blog/5-security-priorities-houses-of-worship">five security priorities</a>, and employers concerned about aggression toward staff can read <a href="/blog/workplace-violence-risk-assessment">what a workplace violence risk assessment covers</a>.</p>
+    `,
+  },
+  {
     slug: "prepare-connecticut-nonprofit-security-grant-next-round",
     title: "How to Prepare for the Next Connecticut Nonprofit Security Grant Round",
     summary: "No round of the state or federal Nonprofit Security Grant Program is open in Connecticut right now, and the 2026 federal window lasted about three weeks. An organization can finish the registrations, the vulnerability assessment, the vendor quotes, and most of the writing before the next notice comes out.",
