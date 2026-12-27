@@ -3,7 +3,7 @@ import Link from "next/link";
 const columns = ["Free self-assessment (ours)", "Free outside assessment", "CSA site assessment"];
 
 const rows: Array<[string, string, string, string]> = [
-  ["Who does it", "You, in about 20 minutes", "Local police, your insurer or a community security program", "Seth Hershman, in your building"],
+  ["Who does it", "You, in about 20 minutes", "Local police, your insurer or a community security program", "Civic Safety Advisors, in your building"],
   ["When", "Today", "When their schedule allows", "A date set on your first call"],
   ["Who you deal with", "No one, unless you book the free call", "Whoever is assigned", "The same person from first call to follow-up"],
   ["What you get", "Scores for eight areas and your ten highest-priority fixes", "Varies, from a walk-through and conversation to a written report", "A written report with ranked fixes and cost estimates, ready for a board, insurer or grant reviewer"],

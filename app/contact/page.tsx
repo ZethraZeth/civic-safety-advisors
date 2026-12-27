@@ -22,7 +22,7 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="mt-4 text-lg text-slate-600">
-              Tell us what is going on at your organization. We reply within one business day. Most assessments are finished within a month of kickoff.
+              Tell us what is going on at your organization. We reply within one business day. Assessments are usually finished within a month of kickoff.
             </p>
           </div>
         </div>

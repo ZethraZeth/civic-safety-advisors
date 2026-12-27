@@ -144,7 +144,7 @@ export const services: Service[] = [
     answer: "A threat and vulnerability assessment is a site-specific review of the threats your organization faces and the physical, procedural, and staffing weaknesses that would let them succeed. It produces a prioritized, costed list of fixes and satisfies the assessment requirement for federal and Connecticut Nonprofit Security Grant Program applications.",
     title: "Threat & Vulnerability Assessment",
     shortDescription: "Identify risks and vulnerabilities before they become incidents.",
-    fullDescription: "Seth Hershman does the site visit and writes the report himself, and most assessments are finished within a month of kickoff. We walk the site, review your procedures and incident history, and identify the threats that apply to you and the weaknesses that would let them succeed. You get a ranked list of fixes with cost estimates and a report written for your board, insurer, or grant reviewer. For organizations with multiple sites, we assess a representative sample or the full portfolio and report findings by property with portfolio-wide recommendations.",
+    fullDescription: "Assessments are usually finished within a month of kickoff. We walk the site, review your procedures and incident history, and identify the threats that apply to you and the weaknesses that would let them succeed. You get a ranked list of fixes with cost estimates and a report written for your board, insurer, or grant reviewer. For organizations with multiple sites, we assess a representative sample or the full portfolio and report findings by property with portfolio-wide recommendations.",
     icon: "Shield",
     category: "physical",
     deliverables: [
