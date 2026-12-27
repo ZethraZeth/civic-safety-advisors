@@ -22,7 +22,7 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="mt-4 text-lg text-slate-600">
-              Tell us what is going on at your organization. We reply within one business day.
+              Tell us what is going on at your organization. We reply within one business day. Most assessments are finished within a month of kickoff.
             </p>
           </div>
         </div>
@@ -161,7 +161,7 @@ const faqs = [
   {
     question: "How long does a typical assessment take?",
     answer:
-      "A threat and vulnerability assessment usually takes two to four weeks from kickoff to final report, depending on the size and complexity of your facility.",
+      "A threat and vulnerability assessment is usually finished within a month of kickoff, depending on the size and complexity of your facility.",
   },
   {
     question: "Do you provide ongoing support after the assessment?",

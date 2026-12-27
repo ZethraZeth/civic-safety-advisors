@@ -14,7 +14,7 @@ export const metadata = {
 
 const facts = [
   { Icon: Clock, text: "20 minutes, about 25 questions" },
-  { Icon: UserRound, text: "No account, no cost, no sales call" },
+  { Icon: UserRound, text: "No account, no cost, nothing to buy, no obligation" },
   { Icon: ShieldCheck, text: "Results on screen right away, plus a summary email" },
   { Icon: FileText, text: "Full PDF report after a free 30-minute consultation" },
 ];
@@ -151,7 +151,7 @@ export default function AssessmentPage() {
           <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">
               <h2 className="text-2xl font-bold tracking-tight text-white">Twenty minutes with one person who knows the building gets you a plan.</h2>
-              <p className="mt-2 text-sm text-white/75">A self-assessment records what you believe about your building. If you want someone to walk it and verify, that is what we do.</p>
+              <p className="mt-2 text-sm text-white/75">For many organizations the self-assessment is enough to get started. Call us if your needs are more complex than a questionnaire can cover, you need a site-specific assessment for a grant, want someone independent to verify what you found, or have a board date or deadline to meet.</p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">
               <Button href={ASSESS_URL} variant="brass">Start the assessment</Button>

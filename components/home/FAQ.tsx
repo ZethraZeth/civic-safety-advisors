@@ -10,6 +10,12 @@ const faqs = [
     href: "/connecticut-nonprofit-security-grant",
   },
   {
+    question: "Can we get a security assessment for free?",
+    answer:
+      "Often, yes, and we will tell you if one fits. Local police, your insurer and some community programs assess at no charge, and our own self-assessment is free. Organizations hire us when they need a date they can plan around, one person from first call to follow-up, and a written report with ranked, costed fixes. We sell no equipment, so the advice is unbiased, and one review covers cameras and locks, the design of the building, and your procedures together.",
+    href: "/blog/how-to-get-security-assessment-connecticut-free-paid-options",
+  },
+  {
     question: "Do you provide virtual safety consulting for nonprofits nationwide?",
     answer:
       "Yes. Our primary service region is Connecticut, New York, Massachusetts, and Rhode Island, but we work remotely with organizations anywhere in the United States. Policy review, training development, strategic planning, and desk-based assessments all work well over video.",
@@ -22,7 +28,7 @@ const faqs = [
   {
     question: "What types of organizations do you work with?",
     answer:
-      "Organizations that serve the public: municipal governments and local agencies, nonprofits and social service agencies, K-12 schools and colleges, healthcare facilities, houses of worship, housing providers, and community centers. We do not work with commercial or corporate clients.",
+      "Organizations that serve the public: municipal governments and local agencies, nonprofits and social service agencies, K-12 schools and colleges, healthcare facilities, houses of worship, housing providers, and community centers. Those are the organizations we know best, and we will talk with any organization that needs independent security advice.",
   },
   {
     question: "How do you coordinate with local public safety agencies?",

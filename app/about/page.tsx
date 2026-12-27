@@ -253,9 +253,9 @@ const approachSteps = [
 
 const whyChooseUs = [
   {
-    title: "One Kind of Client",
+    title: "Organizations That Serve the Public",
     description:
-      "We work only with houses of worship, schools, housing providers, and public organizations, and we do not take corporate clients.",
+      "Most of our work is with houses of worship, schools, housing providers, and public organizations, and that is where our experience is deepest.",
   },
   {
     title: "Practical Experience",

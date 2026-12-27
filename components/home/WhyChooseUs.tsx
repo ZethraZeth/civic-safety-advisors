@@ -4,7 +4,7 @@ const items = [
   {
     title: "We know these buildings",
     text:
-      "We work only in public-facing facilities with volunteer teams and a culture that has to survive the security program.",
+      "We work mostly in public-facing facilities with volunteer teams and a culture that has to survive the security program.",
   },
   {
     title: "Recommendations you can act on",
@@ -15,6 +15,11 @@ const items = [
     title: "We stay available",
     text:
       "The report is not the end of the engagement. We stay on call as budgets shift, staff turn over, and your relationship with local agencies develops.",
+  },
+  {
+    title: "On your schedule",
+    text:
+      "A first call this week, and a site visit date set on that call. Your written report usually follows within a month.",
   },
 ];
 
@@ -28,7 +33,7 @@ export function WhyChooseUs() {
           subtitle="Guidance fitted to your building and your budget."
         />
 
-        <div className="mt-10 grid gap-6 lg:grid-cols-3">
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((i) => (
             <div key={i.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-soft">
               <h3 className="text-base font-bold text-ink-900">{i.title}</h3>

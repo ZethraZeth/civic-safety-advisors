@@ -7,6 +7,7 @@ import Link from "next/link";
 import * as Icons from "lucide-react";
 import { notFound } from "next/navigation";
 import { JsonLd, serviceLd, breadcrumbLd } from "@/components/seo/JsonLd";
+import { AssessmentOptions } from "@/components/services/AssessmentOptions";
 
 export async function generateStaticParams() {
   return services.map((service) => ({
@@ -73,6 +74,8 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           </p>
         </div>
       </section>
+
+      {service.slug === "threat-vulnerability-assessment" && <AssessmentOptions />}
 
       {/* What's Included */}
       <section className="bg-slate-50">
