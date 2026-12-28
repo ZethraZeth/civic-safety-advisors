@@ -38,7 +38,7 @@ export const recentPosts: BlogPost[] = [
     summary: "A Connecticut organization can get a security assessment from an online self-assessment, its local police department, a federal CISA advisor, a community security program, an equipment vendor, or an independent consultant. The free options cost nothing but run on the provider's schedule and scope, so start with a self-assessment today and hire a consultant when you need a full written report by a set date.",
     excerpt:
       "Six ways to get a security assessment in Connecticut, what each one costs and produces, how to request the free ones, and how to tell when a free assessment is enough.",
-    featuredImage: "/assets/images/blog/inspection-checklist.jpg",
+    featuredImage: "/assets/images/blog/site-plan-building-model.jpg",
     category: "physical-security",
     publishedAt: "2026-12-24",
     readTime: 5,
