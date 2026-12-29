@@ -79,7 +79,7 @@ export const locations: Location[] = [
     description: "This page covers the security grant programs open to New York nonprofits, the New York laws that most often shape a security plan, and how an engagement with us works from Connecticut.",
     localContext: "New York runs the federal Nonprofit Security Grant Program through the Division of Homeland Security and Emergency Services and its own Securing Communities Against Hate Crimes program through the Division of Criminal Justice Services.",
     image: "/assets/images/locations/new-york.png",
-    metaDescription: "Security assessments, plans, and training for New York organizations, with notes on New York security grants, workplace violence law, and school safety plans.",
+    metaDescription: "Security assessments, plans, and training for New York organizations, with notes on state security grants, workplace violence law, and school safety.",
     lastModified: "2026-12-29",
     factsCheckedOn: "2026-12-29",
     whoWeServe: [
@@ -262,7 +262,7 @@ export const locations: Location[] = [
     description: "This page covers the security grant available to Rhode Island nonprofits, the Rhode Island laws that most often shape a security plan, and how an engagement with us works from Connecticut.",
     localContext: "In Rhode Island the federal Nonprofit Security Grant Program is handled by the Rhode Island Emergency Management Agency.",
     image: "/assets/images/locations/rhode-island.png",
-    metaDescription: "Security assessments, plans, and training for Rhode Island organizations, with notes on the nonprofit security grant, school safety plans, and guard licensing.",
+    metaDescription: "Security assessments, plans, and training for Rhode Island organizations, with notes on the nonprofit security grant, school safety, and guard licensing.",
     lastModified: "2026-12-29",
     factsCheckedOn: "2026-12-29",
     whoWeServe: [

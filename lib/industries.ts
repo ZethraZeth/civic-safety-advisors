@@ -263,7 +263,7 @@ export const industries: Industry[] = [
     image: "/assets/images/industries/nonprofit.jpg",
     heading: "Security Consulting for Nonprofits and Public Organizations",
     metaTitle: "Security Consulting for Nonprofits",
-    metaDescription: "Low-cost security fixes, staff training, emergency plans, and grant-ready assessments for nonprofits, libraries, and community centers in CT, NY, MA, and RI.",
+    metaDescription: "Low-cost security fixes, staff training, emergency plans, and grant-ready assessments for nonprofits, libraries, and community centers in CT, NY, MA, RI.",
     lastModified: "2026-11-10",
     audience: "Nonprofits, libraries, community centers, and public organizations",
     whoWeWorkWith: [
