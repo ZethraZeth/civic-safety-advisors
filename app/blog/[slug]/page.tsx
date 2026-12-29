@@ -1,11 +1,14 @@
 import { recentPosts, categoryLabels, getPostBySlug } from "@/lib/blog";
-import { BOOKING_URL } from "@/lib/site";
+import { BOOKING_URL, pageTitle } from "@/lib/site";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { Button } from "@/components/ui/Button";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Byline } from "@/components/blog/Byline";
 import { JsonLd, articleLd, breadcrumbLd, faqLd } from "@/components/seo/JsonLd";
+
+// Only the pages built at deploy time exist. Any other address gets the static 404 page, never a per-request render.
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return recentPosts.map((post) => ({
@@ -16,15 +19,11 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   const post = getPostBySlug(params.slug);
 
-  if (!post) {
-    return {
-      title: "Post Not Found | Civic Safety Advisors Blog",
-    };
-  }
+  if (!post) return {};
 
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: pageTitle(post.metaTitle ?? post.title),
+    description: post.metaDescription ?? post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: { type: "article", publishedTime: post.publishedAt, modifiedTime: post.updatedAt ?? post.publishedAt, authors: ["Seth Hershman"], images: [{ url: post.featuredImage }] },
   };

@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { BOOKING_URL, ASSESS_URL, SITE_NAME } from "@/lib/site";
+import { BOOKING_URL, ASSESS_URL, SITE_NAME, pageTitle } from "@/lib/site";
 import { industries, getIndustryBySlug } from "@/lib/industries";
 import { getServiceBySlug } from "@/lib/services";
 import { getPostBySlug } from "@/lib/blog";
@@ -11,6 +11,9 @@ import Link from "next/link";
 import * as Icons from "lucide-react";
 import { notFound } from "next/navigation";
 
+// Only the pages built at deploy time exist. Any other address gets the static 404 page, never a per-request render.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return industries.map((industry) => ({ slug: industry.slug }));
 }
@@ -18,12 +21,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   const industry = getIndustryBySlug(params.slug);
 
-  if (!industry) {
-    return { title: "Industry Not Found" };
-  }
+  if (!industry) return {};
 
   return {
-    title: industry.metaTitle,
+    title: pageTitle(industry.metaTitle),
     description: industry.metaDescription,
     alternates: { canonical: `/industries/${industry.slug}` },
     openGraph: {

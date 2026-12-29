@@ -1,3 +1,5 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { ContactForm } from "@/components/ui/ContactForm";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
@@ -5,10 +7,9 @@ import { BOOKING_URL } from "@/lib/site";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 
 export const metadata = {
-  title: "Contact Us | Branford, CT",
+  title: pageTitle(PAGES.contact.title),
   alternates: { canonical: "/contact" },
-  description:
-    "Contact Civic Safety Advisors in Branford, Connecticut at (203) 676-8193. Serving mission-driven organizations throughout Connecticut, New York, Massachusetts, and Rhode Island. Schedule a free consultation.",
+  description: PAGES.contact.description,
 };
 
 export default function ContactPage() {

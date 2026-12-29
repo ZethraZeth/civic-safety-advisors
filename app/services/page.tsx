@@ -1,3 +1,5 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import {
@@ -10,10 +12,9 @@ import Link from "next/link";
 import * as Icons from "lucide-react";
 
 export const metadata = {
-  title: "Security Consulting Services: Assessments, Plans, Training",
+  title: pageTitle(PAGES.services.title),
   alternates: { canonical: "/services" },
-  description:
-    "Security consulting for organizations in Connecticut, New York, Massachusetts, and Rhode Island: security strategy, policy review, emergency planning, workplace violence assessment, and training for houses of worship, schools, property managers, nonprofits, and municipalities.",
+  description: PAGES.services.description,
 };
 
 export default function ServicesPage() {

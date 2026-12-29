@@ -1,3 +1,5 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { JsonLd, faqLd, breadcrumbLd } from "@/components/seo/JsonLd";
@@ -8,9 +10,8 @@ const PUBLISHED = "2026-11-06";
 const UPDATED = "2026-11-06";
 
 export const metadata = {
-  title: "Connecticut Nonprofit Security Grant Program 2026: Deadlines, Eligibility, and the Assessment You Need",
-  description:
-    "Plain-language guide to the federal Nonprofit Security Grant Program (NSGP) and the state CT-NSGP for Connecticut nonprofits and houses of worship: who qualifies, award caps, the 2026 and 2027 timelines, the required vulnerability assessment, and what the money can buy.",
+  title: pageTitle(PAGES.grantGuide.title),
+  description: PAGES.grantGuide.description,
   alternates: { canonical: "/connecticut-nonprofit-security-grant" },
   openGraph: { type: "article", publishedTime: PUBLISHED, modifiedTime: UPDATED, authors: ["Seth Hershman"] },
 };

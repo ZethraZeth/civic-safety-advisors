@@ -1,3 +1,5 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { Button } from "@/components/ui/Button";
 import { SampleResults } from "@/components/assessment/SampleResults";
 import { Clock, UserRound, ShieldCheck, FileText } from "lucide-react";
@@ -6,10 +8,9 @@ import { JsonLd, faqLd } from "@/components/seo/JsonLd";
 
 
 export const metadata = {
-  title: "Free Security Self-Assessment",
+  title: pageTitle(PAGES.assessment.title),
   alternates: { canonical: "/assessment" },
-  description:
-    "A free 20-minute security self-assessment for houses of worship, housing providers, schools, nonprofits, and clinics in Connecticut. Get a score by area, a prioritized action list with costs, and a PDF for your board, insurer, or grant application.",
+  description: PAGES.assessment.description,
 };
 
 const facts = [

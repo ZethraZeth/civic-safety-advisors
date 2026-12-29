@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/Button";
-import { BOOKING_URL } from "@/lib/site";
+import { BOOKING_URL, pageTitle } from "@/lib/site";
 import { Card } from "@/components/ui/Card";
 import { services, getServiceBySlug, getRelatedServices } from "@/lib/services";
 import { locationSummaries } from "@/lib/locations";
@@ -8,6 +8,9 @@ import * as Icons from "lucide-react";
 import { notFound } from "next/navigation";
 import { JsonLd, serviceLd, breadcrumbLd } from "@/components/seo/JsonLd";
 import { AssessmentOptions } from "@/components/services/AssessmentOptions";
+
+// Only the pages built at deploy time exist. Any other address gets the static 404 page, never a per-request render.
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return services.map((service) => ({
@@ -18,15 +21,11 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   const service = getServiceBySlug(params.slug);
 
-  if (!service) {
-    return {
-      title: "Service Not Found | Civic Safety Advisors",
-    };
-  }
+  if (!service) return {};
 
   return {
-    title: service.title,
-    description: service.answer ?? service.shortDescription,
+    title: pageTitle(service.metaTitle ?? service.title),
+    description: service.metaDescription,
     alternates: { canonical: `/services/${service.slug}` },
   };
 }

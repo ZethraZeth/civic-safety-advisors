@@ -1,3 +1,5 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { industries } from "@/lib/industries";
@@ -6,10 +8,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Industries: Houses of Worship, Schools, Property Management, Nonprofits",
+  title: pageTitle(PAGES.industries.title),
   alternates: { canonical: "/industries" },
-  description:
-    "Security consulting in Connecticut, New York, Massachusetts, and Rhode Island for houses of worship, schools, property management companies, housing providers, nonprofits, and municipalities: assessments, plans, and training.",
+  description: PAGES.industries.description,
 };
 
 export default function IndustriesPage() {

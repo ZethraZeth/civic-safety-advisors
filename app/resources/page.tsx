@@ -1,11 +1,12 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import Link from "next/link";
 import { ClipboardCheck, Landmark, BookOpen, ArrowRight } from "lucide-react";
 import { JsonLd, breadcrumbLd } from "@/components/seo/JsonLd";
 
 export const metadata = {
-  title: "Resources: Free Self-Assessment and Grant Guide",
-  description:
-    "Free tools from Civic Safety Advisors: a 20-minute security self-assessment with scores by area and a prioritized action list, and a plain-language guide to the federal and Connecticut Nonprofit Security Grant Programs.",
+  title: pageTitle(PAGES.resources.title),
+  description: PAGES.resources.description,
   alternates: { canonical: "/resources" },
 };
 

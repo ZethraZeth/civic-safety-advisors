@@ -19,6 +19,10 @@ export interface BlogPost {
   slug: string;
   title: string;
   excerpt: string;
+  /** Title tag when the headline is too long. Whole tag must be 60 characters or fewer; see pageTitle() in lib/site.ts. */
+  metaTitle?: string;
+  /** Meta description, 120-155 characters, when the excerpt is outside that range. */
+  metaDescription?: string;
   /** Two-sentence direct answer shown under the title. */
   summary?: string;
   updatedAt?: string; // ISO date, when materially revised
@@ -34,6 +38,8 @@ export interface BlogPost {
 export const recentPosts: BlogPost[] = [
   {
     slug: "how-to-get-security-assessment-connecticut-free-paid-options",
+    metaTitle: "Security Assessment in Connecticut: Free and Paid Options",
+    metaDescription: "Six ways to get a security assessment in Connecticut, what each costs and produces, how to request the free ones, and when a free one is enough.",
     title: "How to Get a Security Assessment in Connecticut: Free and Paid Options Compared",
     summary: "A Connecticut organization can get a security assessment from an online self-assessment, its local police department, a federal CISA advisor, a community security program, an equipment vendor, or an independent consultant. The free options cost nothing but run on the provider's schedule and scope, so start with a self-assessment today and hire a consultant when you need a full written report by a set date.",
     excerpt:
@@ -104,6 +110,8 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "prepare-connecticut-nonprofit-security-grant-next-round",
+    metaTitle: "Prepare for the Next Connecticut Nonprofit Security Grant",
+    metaDescription: "What to do now for the state and federal Nonprofit Security Grant: EM Grants and SAM.gov registration, documents to gather, the assessment, and quotes.",
     title: "How to Prepare for the Next Connecticut Nonprofit Security Grant Round",
     summary: "No round of the state or federal Nonprofit Security Grant Program is open in Connecticut right now, and the 2026 federal window lasted about three weeks. An organization can finish the registrations, the vulnerability assessment, the vendor quotes, and most of the writing before the next notice comes out.",
     excerpt:
@@ -216,6 +224,8 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "flagging-violent-patients-connecticut-working-group",
+    metaTitle: "Flagging Violent Patients: What Connecticut Is Studying",
+    metaDescription: "What Connecticut's working group was asked to study, the questions a flagging system must answer, and how to set up a safety flag in your own practice.",
     title: "Flagging Patients With a History of Violence: What Connecticut Is Studying",
     summary: "A Connecticut working group is studying whether providers should report patient violence through the State-wide Health Information Exchange so that other providers are alerted before a visit. Its report is due to the legislature by January 1, 2027; nothing is required of providers yet, and a practice can put the same protection in its own records now.",
     excerpt:
@@ -270,6 +280,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "connecticut-security-guard-contractor-change-90-day-rule",
+    metaTitle: "Changing Guard Companies in Connecticut After July 1, 2027",
     title: "Changing Security Guard Companies in Connecticut After July 1, 2027",
     summary: "Starting July 1, 2027, when a covered Connecticut building changes security guard companies, the new company must offer jobs to the outgoing company's guards and keep them for at least 90 days. The building owner or manager must give written notice at least 15 days before the change, so a contractor switch has to be planned further ahead.",
     excerpt:
@@ -335,6 +346,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "cost-of-workplace-assault-connecticut-employer",
+    metaDescription: "Where the costs of a workplace assault land, who pays each one, a worksheet for estimating a single incident, and a worked example for Connecticut.",
     title: "What a Workplace Assault Costs a Connecticut Employer",
     summary: "An assault on an employee costs the employer workers' compensation, salary, shift coverage, management time, and usually higher insurance costs later. For Connecticut health care providers and school districts the bill went up on October 1, 2026, when assault claims began paying 100% of average weekly earnings with no weekly cap.",
     excerpt:
@@ -465,6 +477,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "front-desk-safety-medical-dental-offices-connecticut",
+    metaDescription: "Why front-desk staff are covered by the new Connecticut law, a layout checklist, six procedures every office needs, and what to say to an upset patient.",
     title: "Front-Desk Safety at Connecticut Medical and Dental Offices",
     summary: "Front-desk staff at Connecticut medical and dental offices are now covered by the state's higher workers' compensation benefit for employees assaulted at work, in effect since October 1, 2026. The front desk is where an upset patient or family member meets staff first, and most of what makes it safer is layout and procedure.",
     excerpt:
@@ -537,6 +550,8 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "connecticut-public-act-26-12-assault-workers-comp",
+    metaTitle: "Public Act 26-12: Assaults on Health Care and School Staff",
+    metaDescription: "Connecticut Public Act 26-12: who is covered, what an injured employee receives, who pays for it, and five things an employer should do now.",
     title: "Connecticut Public Act 26-12: What Changed for Assaults on Health Care and School Staff",
     summary: "Since October 1, 2026, Connecticut workers' compensation pays health care workers and school staff who cannot work after an on-the-job assault 100% of their average weekly earnings, with no weekly cap. Full salary continues while they are out, and the absence cannot be charged to sick, vacation, or personal leave.",
     excerpt:
@@ -602,6 +617,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "workplace-violence-risk-assessment",
+    metaTitle: "What a Workplace Violence Risk Assessment Covers",
     title: "What a Workplace Violence Risk Assessment Covers (and What OSHA Expects)",
     summary: "A workplace violence risk assessment identifies where staff are exposed to aggression from the public, clients, residents, or coworkers, by site and by role, and produces a written prevention plan with controls ranked by cost. OSHA has no general workplace violence standard, but it enforces the General Duty Clause against employers who knew of a recognized hazard and did not address it, and Connecticut requires health care employers with 50 or more staff to assess annually and keep a plan.",
     excerpt:
@@ -685,6 +701,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "access-control-for-commercial-buildings",
+    metaTitle: "Access Control for Commercial Buildings: What Comes First",
     title: "Access Control for Commercial Buildings: What to Install First",
     summary: "Start access control with the things that cost nothing: one controlled entrance during business hours, a key and code register, and a visitor procedure. Then add electronic locks at the main entrance and the few interior doors that matter, and only then consider a full card or fob system. For many small commercial buildings the first two steps are enough.",
     excerpt:
@@ -753,6 +770,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "security-guards-vs-cameras",
+    metaTitle: "Security Guards vs. Cameras: Which Does Your Building Need?",
     title: "Security Guards vs. Cameras: Which One Does Your Building Actually Need?",
     summary: "Cameras record and, if someone is watching, alert; a guard deters, observes, and acts, but only while on post. For most small organizations the right order is doors and lighting first, then cameras for coverage you cannot staff, then a guard for the specific hours and situations where a person needs to be present.",
     excerpt:
@@ -817,6 +835,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "security-guard-contract-checklist",
+    metaTitle: "Security Guard Contract Checklist: 12 Things in Writing",
     title: "Security Guard Contract Checklist: 12 Things to Get in Writing",
     summary: "A security guard contract should spell out the hours and posts covered, the post orders, the named supervisor, replacement for no-shows, insurance with you as additional insured, incident reporting deadlines, and a 30-day cancellation right. If any of these are missing, you are buying hours, not a service.",
     excerpt:
@@ -942,6 +961,8 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "emergency-response-planning-connecticut-synagogues",
+    metaTitle: "Emergency Response Planning for Connecticut Synagogues",
+    metaDescription: "How Connecticut synagogue leaders can set up emergency coordination with local police, fire, and EMS, and what changes with NSGP-funded equipment.",
     summary: "Connecticut synagogues should build their emergency response plan with the local fire marshal, EMS, and police before an incident, not after. This guide covers who to contact, what to agree on in advance, and how to document it so the plan holds up in a drill and in a Nonprofit Security Grant application.",
     title: "Emergency Response Planning for Connecticut Synagogues: Coordinating with Fire, EMS, and Police",
     excerpt:
@@ -1204,6 +1225,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "before-you-buy-cameras-apartment-buildings",
+    metaDescription: "What to fix first at a 30-unit apartment building before buying cameras, and the situations where cameras are worth what they cost.",
     summary: "Cameras rarely stop incidents at apartment buildings; they record them. Before buying, fix door hardware, lighting, key control, and staff procedures, then decide whether cameras are still the best use of the money.",
     title: "Before You Buy Cameras for Your Apartment Buildings",
     excerpt:
@@ -1270,6 +1292,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "5-security-priorities-houses-of-worship",
+    metaDescription: "Five security priorities for a house of worship: the areas that most often drive risk and the quick fixes to make first in each.",
     summary: "The five things every house of worship should address first are one main entrance with greeters during services, check-in and a two-adult rule for children's programs, simple emergency procedures, a walk-through of the building, and a small trained safety team. Most of it takes procedures and training, not equipment.",
     title: "5 Security Priorities Every House of Worship Should Address",
     excerpt:
@@ -1359,6 +1382,8 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "hiring-security-guards",
+    metaTitle: "How to Hire Security Guards and What It Costs",
+    metaDescription: "A checklist for hiring security guards: what to decide first, what to verify, what it costs in Connecticut, and the questions to ask each company.",
     title: "How to Hire Security Guards: What to Look For (and What It Costs)",
     summary: "To hire security guards, first write down what the guard is there to do, then choose between a licensed contract company and a direct hire, verify Connecticut licensing and insurance, and put post orders and reporting in a written agreement. Expect to pay roughly $28 to $40 per hour for an unarmed contract guard in Connecticut and $40 to $65 for armed.",
     excerpt:
@@ -1483,6 +1508,7 @@ export const recentPosts: BlogPost[] = [
   },
   {
     slug: "emergency-response-plan-where-to-start",
+    metaDescription: "A step-by-step way to start an emergency response plan: list the likeliest incidents, decide who does what in the first ten minutes, and write it down.",
     summary: "Start an emergency response plan by listing the five incidents most likely at your site and deciding who does what in the first ten minutes of each. Write that down, walk it with staff, and expand from there.",
     title: "Creating an Emergency Response Plan: Where to Start",
     excerpt:

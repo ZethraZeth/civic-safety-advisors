@@ -1,3 +1,5 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { Button } from "@/components/ui/Button";
 import { BOOKING_URL } from "@/lib/site";
 import { Card } from "@/components/ui/Card";
@@ -6,10 +8,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Service Areas: Connecticut, New York, Massachusetts, Rhode Island",
+  title: pageTitle(PAGES.locations.title),
   alternates: { canonical: "/locations" },
-  description:
-    "Civic Safety Advisors serves mission-driven organizations throughout Connecticut, New York, Massachusetts, and Rhode Island. Virtual consultations nationwide.",
+  description: PAGES.locations.description,
 };
 
 export default function LocationsPage() {

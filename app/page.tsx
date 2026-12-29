@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { BOOKING_URL } from "@/lib/site";
+import { BOOKING_URL, pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { Button } from "@/components/ui/Button";
 import { TrustIndicators } from "@/components/home/TrustIndicators";
 import { ServicesOverview } from "@/components/home/ServicesOverview";
@@ -12,6 +13,12 @@ import { RecentInsights } from "@/components/home/RecentInsights";
 import { CTABanner } from "@/components/home/CTABanner";
 import { AssessmentPromo } from "@/components/home/AssessmentPromo";
 import { ScrollStatement } from "@/components/home/ScrollStatement";
+
+export const metadata = {
+  title: pageTitle(PAGES.home.title),
+  description: PAGES.home.description,
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   return (
@@ -38,11 +45,11 @@ export default function HomePage() {
               <h1 className="mt-3 text-white">
                 <span className="block text-4xl font-bold tracking-tight sm:text-5xl lg:text-[3.4rem] lg:leading-[1.08]">
                   Practical Security Planning &amp; Preparedness
-                </span>
+                </span>{" "}
                 <span className="mt-5 block text-2xl font-normal leading-snug text-white/85 sm:text-3xl">
-                  for <span className="font-semibold text-brass-500">houses of worship</span>,<br />
-                  <span className="font-semibold text-brass-500">schools</span>,<br />
-                  <span className="font-semibold text-brass-500">property managers</span>,<br />
+                  for <span className="font-semibold text-brass-500">houses of worship</span>,{" "}<br />
+                  <span className="font-semibold text-brass-500">schools</span>,{" "}<br />
+                  <span className="font-semibold text-brass-500">property managers</span>,{" "}<br />
                   and <span className="font-semibold text-brass-500">public organizations</span>
                 </span>
               </h1>

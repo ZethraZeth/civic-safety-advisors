@@ -13,6 +13,8 @@ export interface Industry {
   metaTitle: string;
   /** Search result description, about 155 characters. */
   metaDescription: string;
+  /** YYYY-MM-DD. Change this only when this page's visible content changes. The sitemap reads it. */
+  lastModified: string;
   /** Plain-language name for the audience, used in structured data. */
   audience: string;
   /** Kinds of organization in this group. */
@@ -49,8 +51,9 @@ export const industries: Industry[] = [
     ],
     image: "/assets/images/industries/worship.jpg",
     heading: "Security Consulting for Houses of Worship",
-    metaTitle: "Security Consulting for Houses of Worship",
+    metaTitle: "House of Worship Security Consulting",
     metaDescription: "Security assessments, volunteer safety team training, and emergency plans for churches, synagogues, mosques, and temples in CT, NY, MA, and RI.",
+    lastModified: "2026-11-10",
     audience: "Houses of worship and faith communities",
     whoWeWorkWith: [
       "Churches and parishes",
@@ -121,6 +124,7 @@ export const industries: Industry[] = [
     heading: "Security Consulting for Schools and Colleges",
     metaTitle: "School Security Consulting",
     metaDescription: "Access control reviews, emergency operations plans, and staff training for K-12 schools, colleges, and childcare programs in CT, NY, MA, and RI.",
+    lastModified: "2026-11-10",
     audience: "Schools, colleges, and other educational institutions",
     whoWeWorkWith: [
       "Public and private K-12 schools",
@@ -189,8 +193,9 @@ export const industries: Industry[] = [
     ],
     image: "/assets/images/industries/property.jpg",
     heading: "Security Consulting for Property Managers and Housing Providers",
-    metaTitle: "Security Consulting for Property Managers",
+    metaTitle: "Property Manager Security Consulting",
     metaDescription: "Workplace violence assessments, lone-worker safety, and building security reviews for property managers and housing providers in CT, NY, MA, and RI.",
+    lastModified: "2026-11-10",
     audience: "Property management companies and housing providers",
     whoWeWorkWith: [
       "Property management companies",
@@ -260,6 +265,7 @@ export const industries: Industry[] = [
     heading: "Security Consulting for Nonprofits and Public Organizations",
     metaTitle: "Security Consulting for Nonprofits",
     metaDescription: "Low-cost security fixes, staff training, emergency plans, and grant-ready assessments for nonprofits, libraries, and community centers in CT, NY, MA, and RI.",
+    lastModified: "2026-11-10",
     audience: "Nonprofits, libraries, community centers, and public organizations",
     whoWeWorkWith: [
       "Community centers",

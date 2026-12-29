@@ -1,12 +1,13 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import Image from "next/image";
 
 export const metadata = {
-  title: "About Seth Hershman and Civic Safety Advisors",
+  title: pageTitle(PAGES.about.title),
   alternates: { canonical: "/about" },
-  description:
-    "Civic Safety Advisors is a security consulting firm in Branford, Connecticut, founded by Seth Hershman, a former Yale University Police detective and Connecticut DESPP policy advisor. We serve houses of worship, schools, property managers, and public organizations in Connecticut, New York, Massachusetts, and Rhode Island.",
+  description: PAGES.about.description,
 };
 
 export default function AboutPage() {

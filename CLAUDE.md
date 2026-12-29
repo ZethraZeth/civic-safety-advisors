@@ -8,6 +8,18 @@
 **GitHub Repository**: https://github.com/ZethraZeth/civic-safety-advisors
 **Branch**: master
 
+## Titles, descriptions and sitemap dates (read before changing any page)
+
+- **When a page's visible content changes, update its `lastModified`** (YYYY-MM-DD) in the same commit:
+  - Fixed pages (home, about, contact, services index and so on): `lib/pages.ts`
+  - Service, industry and location pages: the `lastModified` field on that item in `lib/services.ts`, `lib/industries.ts`, `lib/locations.ts`
+  - Blog posts: set `updatedAt` on the post in `lib/blog.ts` (the sitemap uses `updatedAt`, otherwise `publishedAt`)
+- Do not change `lastModified` for a title, description, styling or code-only change. Never use `new Date()`, build time or git dates in `app/sitemap.ts`.
+- Title tags are 60 characters or fewer for the whole tag. Always set titles with `pageTitle()` from `lib/site.ts`; it adds " | Civic Safety Advisors" only when the result fits. Long blog headlines get a shorter `metaTitle`.
+- Meta descriptions are 120-155 characters (the check allows 110-160).
+- `npm run build` runs `scripts/check-seo.mjs` after `next build` and fails when a title or description is out of range, or when the sitemap has a timestamp, a single repeated date, or mostly today's date. `npm run check:seo` prints every title and description.
+- Blog, service, industry and location routes set `dynamicParams = false`, so only pages built at deploy time exist and nothing renders per request. Keep it that way.
+
 ## Project Goal
 
 Build a complete, professional security consulting website for Civic Safety Advisors with:

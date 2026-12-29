@@ -1,7 +1,9 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 export const metadata = {
-  title: "Privacy Policy",
+  title: pageTitle(PAGES.privacy.title),
   alternates: { canonical: "/privacy" },
-  description: "Privacy Policy for Civic Safety Advisors",
+  description: PAGES.privacy.description,
 };
 
 export default function PrivacyPage() {

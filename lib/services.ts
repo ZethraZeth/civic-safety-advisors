@@ -4,6 +4,12 @@ export interface Service {
   slug: string;
   title: string;
   shortDescription: string;
+  /** Title tag when it should differ from the page heading. See pageTitle() in lib/site.ts. */
+  metaTitle?: string;
+  /** Meta description, 120-155 characters. */
+  metaDescription: string;
+  /** YYYY-MM-DD. Change this only when this page's visible content changes. The sitemap reads it. */
+  lastModified: string;
   /** Two-sentence direct answer shown first on the page; written to be quoted by search and AI engines. */
   answer?: string;
   fullDescription: string;
@@ -18,6 +24,8 @@ export const services: Service[] = [
   // CATEGORY 0: STRATEGY & COORDINATION
   {
     slug: "security-strategy-coordination",
+    metaDescription: "We compare what local police, fire, and emergency management already provide with what you pay for privately, and write a plan for who does what.",
+    lastModified: "2026-11-07",
     answer: "Security strategy coordination is a review of what your local police, fire, and emergency management agencies already provide, matched against what you are paying for privately. The result is a written plan that removes overlap, fills real gaps, and names who does what before, during, and after an incident.",
     title: "Security Strategy & Public Safety Coordination",
     shortDescription: "Find out what local police, fire, and emergency management already provide, decide what private security you still need, and settle who does what during an incident.",
@@ -43,6 +51,8 @@ export const services: Service[] = [
   // CATEGORY 1: POLICY & COMPLIANCE
   {
     slug: "workplace-violence-employee-safety",
+    metaDescription: "A workplace violence risk assessment by site and by role, including lone-worker exposure, with a written prevention program and reporting process.",
+    lastModified: "2026-11-10",
     answer: "A workplace violence and employee safety assessment identifies where your staff are exposed to aggression from the public, clients, or residents, including lone work, home visits, and front-desk interactions. You get written procedures, a reporting process, and training priorities that satisfy OSHA's general duty expectations and your insurer's questions.",
     title: "Workplace Violence Risk Assessment & Employee Safety",
     shortDescription: "A workplace violence risk assessment by site and by role, including lone-worker exposure, with the written prevention program to manage what it finds.",
@@ -68,6 +78,8 @@ export const services: Service[] = [
   },
   {
     slug: "policy-procedure-review",
+    metaDescription: "We read your security policies, incident forms, and post orders against how your building operates and return a marked-up set your staff can use.",
+    lastModified: "2026-11-07",
     answer: "A policy and procedure review reads your existing security policies, incident reporting forms, and post orders against how your building actually operates. We return a marked-up set with the gaps closed and the language made usable by the people who have to follow it.",
     title: "Review of Policies, Procedures & Post Orders",
     shortDescription: "Evaluate and strengthen your security policies, incident reporting procedures, and post orders.",
@@ -92,6 +104,8 @@ export const services: Service[] = [
   },
   {
     slug: "state-licensing",
+    metaDescription: "Which security activities need a license in Connecticut, New York, Massachusetts, and Rhode Island, and how to stay compliant when you hire guards.",
+    lastModified: "2026-11-07",
     answer: "State licensing guidance tells you which security activities in Connecticut, New York, Massachusetts, and Rhode Island require licensed personnel or registered companies, and how to stay compliant when you hire guards or run your own safety team. It prevents the common mistake of paying for a service the vendor is not licensed to provide.",
     title: "State Licensing and Permit Requirements",
     shortDescription: "We tell you which security activities need a license in your state and how to stay compliant when you hire guards or run your own team.",
@@ -115,6 +129,8 @@ export const services: Service[] = [
   },
   {
     slug: "security-personnel-management",
+    metaDescription: "Help specifying, hiring, supervising, and evaluating security guards, contracted or in-house, with written post orders and performance standards.",
+    lastModified: "2026-11-07",
     answer: "Security personnel management covers how to specify, hire, supervise, and evaluate guards, whether contracted or in-house. We write the post orders and performance standards so the guard contract delivers what you are paying for.",
     title: "Hiring, Retention, and Termination of Security Guards",
     shortDescription: "We help you specify, hire, supervise, and evaluate security staff, contracted or in-house.",
@@ -141,6 +157,8 @@ export const services: Service[] = [
   // CATEGORY 2: PHYSICAL SECURITY ASSESSMENT
   {
     slug: "threat-vulnerability-assessment",
+    metaDescription: "A site-specific review of the threats you face and the weaknesses that expose you, with a prioritized list of fixes. Accepted for NSGP applications.",
+    lastModified: "2026-12-27",
     answer: "A threat and vulnerability assessment is a site-specific review of the threats your organization faces and the physical, procedural, and staffing weaknesses that would let them succeed. It produces a prioritized, costed list of fixes and satisfies the assessment requirement for federal and Connecticut Nonprofit Security Grant Program applications.",
     title: "Threat & Vulnerability Assessment",
     shortDescription: "Identify risks and vulnerabilities before they become incidents.",
@@ -165,6 +183,8 @@ export const services: Service[] = [
   },
   {
     slug: "building-access-control",
+    metaDescription: "A review of how people get into and move through your building: doors, keys, codes, visitor check-in, and the interior areas that should be locked.",
+    lastModified: "2026-11-07",
     answer: "A building access control review looks at every way people get into and move through your building: doors, keys, codes, visitor check-in, and secured interior areas. Most findings are procedural and cost little; hardware recommendations come only where they change the outcome.",
     title: "Building Access Control and Security",
     shortDescription: "We review doors, keys, codes, visitor check-in, and the interior areas that should be locked.",
@@ -189,6 +209,8 @@ export const services: Service[] = [
   },
   {
     slug: "parking-lot-security",
+    metaDescription: "A review of parking lot lighting, sightlines, camera coverage, the perimeter, and the walk between cars and doors, including after dark.",
+    lastModified: "2026-11-07",
     answer: "A parking lot security review covers lighting levels, sightlines, camera coverage, access points, and the walk between cars and doors, especially for staff leaving after dark. Lighting and landscaping fixes usually do more than cameras.",
     title: "Parking Lot Security, Lighting & Perimeter",
     shortDescription: "We check lighting, sightlines, cameras, and the walk from the car to the door.",
@@ -213,6 +235,8 @@ export const services: Service[] = [
   },
   {
     slug: "video-systems-review",
+    metaDescription: "A review of your security cameras: what they cover, recording quality, how long footage is kept, and who watches it, before you add more.",
+    lastModified: "2026-11-07",
     answer: "A video systems review checks whether your cameras cover the right places, record at usable quality, retain footage long enough, and are monitored or reviewed by someone. It tells you what to fix before you add more cameras.",
     title: "Review of Video Systems & Security Cameras",
     shortDescription: "We check whether your cameras cover the right places, record usable footage, and are ever watched.",
@@ -237,6 +261,8 @@ export const services: Service[] = [
   },
   {
     slug: "physical-security-review",
+    metaDescription: "A walk-through of doors, locks, lighting, cameras, alarms, and layout, scored against your risks, with findings ranked by what to do first.",
+    lastModified: "2026-11-07",
     answer: "A physical security review is a walk-through of doors, locks, lighting, cameras, alarms, and layout, scored against your actual risks. It is the foundation for grant applications, insurance conversations, and capital planning.",
     title: "Physical Security Review",
     shortDescription: "We walk through doors, locks, lighting, cameras, and alarms and score them against your risks.",
@@ -263,6 +289,8 @@ export const services: Service[] = [
   // CATEGORY 3: EMERGENCY PREPAREDNESS & TRAINING
   {
     slug: "emergency-response-plans",
+    metaDescription: "Emergency response plans that say who does what in the first minutes of a fire, medical emergency, intruder, or severe weather at your building.",
+    lastModified: "2026-11-07",
     answer: "An emergency response plan says who does what in the first minutes of a specific incident: fire, medical emergency, hostile intruder, severe weather, bomb threat, or utility failure. We write plans your staff can follow under stress and coordinate them with local police and fire.",
     title: "Emergency Response Plans",
     shortDescription: "Develop incident-specific response procedures for your facility.",
@@ -287,6 +315,8 @@ export const services: Service[] = [
   },
   {
     slug: "emergency-operations-plans",
+    metaDescription: "An emergency operations plan covers how your organization keeps running after an incident: decision authority, relocation, communication, recovery.",
+    lastModified: "2026-11-07",
     answer: "An emergency operations plan covers how your organization keeps running or recovers after an incident: communications, decision authority, relocation, and return to normal. It fills the gap between an evacuation plan and the next business day.",
     title: "Emergency Operations Plans",
     shortDescription: "We plan how your organization keeps running, or gets running again, after an incident.",
@@ -311,6 +341,8 @@ export const services: Service[] = [
   },
   {
     slug: "safety-team-training",
+    metaDescription: "Training for a volunteer or staff safety team, built around your building and your emergency plan, with role checklists and a refresher schedule.",
+    lastModified: "2026-11-07",
     answer: "Safety team training prepares a volunteer or staff team to observe, de-escalate, direct people, and work with responders during an incident. Training is built around your building and your plan, not a generic curriculum.",
     title: "Safety Response Team Training Plans",
     shortDescription: "Train a volunteer or staff safety team around your building and your plan.",
@@ -335,6 +367,8 @@ export const services: Service[] = [
   },
   {
     slug: "safety-team-procedures",
+    metaDescription: "Written procedures for a safety team: when it activates, how members communicate, what they may do, and how they hand off to police, fire, and EMS.",
+    lastModified: "2026-11-07",
     answer: "Safety team procedures define the team's authority, positions, communication, and response steps in writing so volunteers act consistently and within the law. They are the document that makes safety team training stick.",
     title: "Safety Response Team Procedures",
     shortDescription: "We write the procedures that tell your safety team what they may do, and how.",
@@ -359,6 +393,8 @@ export const services: Service[] = [
   },
   {
     slug: "staff-training",
+    metaDescription: "Security awareness training for staff and volunteers: spotting concerning behavior, handling an aggressive visitor, reporting, and the emergency plan.",
+    lastModified: "2026-11-07",
     answer: "Staff security awareness training teaches every employee how to spot concerning behavior, handle an aggressive visitor, report an incident, and follow the emergency plan. Sessions are short, practical, and tied to your procedures.",
     title: "Staff Training",
     shortDescription: "Security awareness training for staff and volunteers who are not security professionals.",
@@ -383,6 +419,8 @@ export const services: Service[] = [
   },
   {
     slug: "active-shooter-training",
+    metaDescription: "Active threat response training built on current law enforcement guidance: run, hide, fight, lockdown and lockout, and what arriving police will do.",
+    lastModified: "2026-12-12",
     answer: "Active threat response training teaches staff the run, hide, fight decision, how lockdown and lockout differ, and what to expect from arriving police. It is delivered without theatrics and built on current law enforcement guidance.",
     title: "Active Shooter Training",
     shortDescription: "Evidence-based active threat response training for your organization.",
@@ -409,6 +447,8 @@ export const services: Service[] = [
   // GRANT SUPPORT (listed under Strategy & Coordination)
   {
     slug: "security-grant-application-support",
+    metaDescription: "We prepare the vulnerability assessment, narrative, and budget for a federal or Connecticut Nonprofit Security Grant application. Your team files it.",
+    lastModified: "2026-12-12",
     answer: "Security grant application support prepares the material a Nonprofit Security Grant Program application asks for: the site-specific vulnerability assessment, the threat and vulnerability narrative, the budget lines, and complete answers for the self-assessment survey. Your organization registers, certifies, and files the application. We prepare the documents for a flat fee that does not depend on an award.",
     title: "Security Grant Application Support",
     shortDescription: "The vulnerability assessment, narrative, and budget for a federal or Connecticut Nonprofit Security Grant application, prepared so your team can file it.",

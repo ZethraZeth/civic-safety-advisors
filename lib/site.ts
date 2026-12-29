@@ -33,3 +33,12 @@ export const DESCRIPTION =
 export function absoluteUrl(path: string): string {
   return path.startsWith("http") ? path : `${SITE_URL}${path.startsWith("/") ? "" : "/"}${path}`;
 }
+
+const TITLE_SUFFIX = ` | ${SITE_NAME}`;
+/**
+ * Title tag for a page. Adds " | Civic Safety Advisors" when the whole tag stays at 60 characters
+ * or fewer, and leaves the site name off when it would not fit. Use for every page title.
+ */
+export function pageTitle(title: string): { absolute: string } {
+  return { absolute: title.length + TITLE_SUFFIX.length <= 60 ? `${title}${TITLE_SUFFIX}` : title };
+}

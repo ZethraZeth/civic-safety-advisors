@@ -5,14 +5,15 @@ import { Footer } from "@/components/layout/Footer";
 import { Analytics } from "@vercel/analytics/next";
 import { JsonLd, organizationLd, personLd } from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_NAME, DESCRIPTION, OG_IMAGE } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Security Consulting for Houses of Worship, Schools & Property Managers in Connecticut | Civic Safety Advisors",
+    default: "Security Consulting in Connecticut | Civic Safety Advisors",
     template: "%s | Civic Safety Advisors",
   },
-  description: DESCRIPTION,
+  description: PAGES.home.description,
   applicationName: SITE_NAME,
   alternates: { canonical: "/" },
   openGraph: {

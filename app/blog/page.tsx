@@ -1,11 +1,12 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 import { recentPosts } from "@/lib/blog";
 import { BlogGrid } from "@/components/blog/BlogGrid";
 
 export const metadata = {
-  title: "Security Planning Blog",
+  title: pageTitle(PAGES.blog.title),
   alternates: { canonical: "/blog" },
-  description:
-    "Practical security planning guidance for houses of worship, schools, housing providers, nonprofits, and municipalities in Connecticut, New York, Massachusetts, and Rhode Island.",
+  description: PAGES.blog.description,
 };
 
 export default function BlogPage() {

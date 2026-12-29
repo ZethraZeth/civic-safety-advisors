@@ -1,7 +1,9 @@
+import { pageTitle } from "@/lib/site";
+import { PAGES } from "@/lib/pages";
 export const metadata = {
-  title: "Terms of Service",
+  title: pageTitle(PAGES.terms.title),
   alternates: { canonical: "/terms" },
-  description: "Terms of Service for Civic Safety Advisors",
+  description: PAGES.terms.description,
 };
 
 export default function TermsPage() {
