@@ -45,8 +45,8 @@ export const industries: Industry[] = [
     ],
     keyServices: [
       "threat-vulnerability-assessment",
-      "safety-team-training",
-      "active-shooter-training",
+      "staff-training",
+      "policy-procedure-review",
       "emergency-response-plans",
     ],
     image: "/assets/images/industries/worship.jpg",
@@ -116,9 +116,8 @@ export const industries: Industry[] = [
     ],
     keyServices: [
       "building-access-control",
-      "emergency-operations-plans",
+      "emergency-response-plans",
       "staff-training",
-      "active-shooter-training",
     ],
     image: "/assets/images/industries/school.jpg",
     heading: "Security Consulting for Schools and Colleges",
@@ -257,7 +256,7 @@ export const industries: Industry[] = [
     ],
     keyServices: [
       "policy-procedure-review",
-      "physical-security-review",
+      "threat-vulnerability-assessment",
       "staff-training",
       "emergency-response-plans",
     ],

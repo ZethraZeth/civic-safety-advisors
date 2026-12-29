@@ -18,6 +18,8 @@
 - Title tags are 60 characters or fewer for the whole tag. Always set titles with `pageTitle()` from `lib/site.ts`; it adds " | Civic Safety Advisors" only when the result fits. Long blog headlines get a shorter `metaTitle`.
 - Meta descriptions are 120-155 characters (the check allows 110-160).
 - `npm run build` runs `scripts/check-seo.mjs` after `next build` and fails when a title or description is out of range, or when the sitemap has a timestamp, a single repeated date, or mostly today's date. `npm run check:seo` prints every title and description.
+- Eight service pages were merged into others on 2026-12-29. Their old URLs redirect permanently in `next.config.mjs` (list mirrored in `retiredServices` in `lib/services.ts`). Do not link to them or reuse the slugs.
+- State facts on the New York, Massachusetts and Rhode Island location pages come from the official sources linked on each page. When you recheck them, update `factsCheckedOn` and `lastModified`.
 - Blog, service, industry and location routes set `dynamicParams = false`, so only pages built at deploy time exist and nothing renders per request. Keep it that way.
 
 ## Project Goal

@@ -8,6 +8,7 @@ import * as Icons from "lucide-react";
 import { notFound } from "next/navigation";
 import { JsonLd, serviceLd, breadcrumbLd } from "@/components/seo/JsonLd";
 import { AssessmentOptions } from "@/components/services/AssessmentOptions";
+import { RichText } from "@/components/ui/RichText";
 
 // Only the pages built at deploy time exist. Any other address gets the static 404 page, never a per-request render.
 export const dynamicParams = false;
@@ -64,13 +65,36 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         </div>
       </section>
 
-      {/* Overview */}
+      {/* Overview, or the page's own sections */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
-          <h2 className="text-2xl font-bold tracking-tight text-ink-900">Overview</h2>
-          <p className="mt-4 text-base leading-7 text-slate-600">
-            {service.fullDescription}
-          </p>
+          {service.sections ? (
+            <div className="space-y-12">
+              {service.sections.map((section) => (
+                <div key={section.heading}>
+                  <h2 className="text-2xl font-bold tracking-tight text-ink-900">{section.heading}</h2>
+                  {section.paragraphs.map((p, i) => (
+                    <p key={i} className="mt-4 text-base leading-7 text-slate-600"><RichText text={p} /></p>
+                  ))}
+                  {section.bullets && (
+                    <ul className="mt-5 space-y-2">
+                      {section.bullets.map((b) => (
+                        <li key={b} className="flex gap-3">
+                          <Icons.Check className="mt-0.5 h-5 w-5 flex-shrink-0 text-brass-600" />
+                          <span className="text-base text-slate-700">{b}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <>
+              <h2 className="text-2xl font-bold tracking-tight text-ink-900">Overview</h2>
+              <p className="mt-4 text-base leading-7 text-slate-600">{service.fullDescription}</p>
+            </>
+          )}
         </div>
       </section>
 
@@ -130,7 +154,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl">
             <h2 className="text-2xl font-bold tracking-tight text-ink-900">
-              {service.title} Services Across Connecticut, New York, Massachusetts, and Rhode Island
+              Available in Connecticut, New York, Massachusetts, and Rhode Island
             </h2>
             <p className="mt-4 text-base leading-7 text-slate-600">
               We provide {service.title.toLowerCase()} on site to organizations in Connecticut, New York, Massachusetts, and Rhode Island.

@@ -29,8 +29,8 @@ test.describe('Smoke Tests - Core Functionality', () => {
     await page.goto('/services/threat-vulnerability-assessment');
     await expect(page.getByRole('heading', { name: /Threat & Vulnerability Assessment/i })).toBeVisible();
 
-    await page.goto('/services/active-shooter-training');
-    await expect(page.getByRole('heading', { name: /Active Shooter Training/i })).toBeVisible();
+    await page.goto('/services/staff-training');
+    await expect(page.getByRole('heading', { name: /Active Shooter Training/i }).first()).toBeVisible();
   });
 
   test('blog post pages load correctly', async ({ page }) => {

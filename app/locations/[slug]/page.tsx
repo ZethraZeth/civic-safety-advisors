@@ -8,6 +8,7 @@ import Image from "next/image";
 import * as Icons from "lucide-react";
 import { notFound } from "next/navigation";
 import { JsonLd, locationServiceLd, breadcrumbLd } from "@/components/seo/JsonLd";
+import { RichText } from "@/components/ui/RichText";
 
 // Only the pages built at deploy time exist. Any other address gets the static 404 page, never a per-request render.
 export const dynamicParams = false;
@@ -70,6 +71,39 @@ export default function LocationPage({ params }: { params: { slug: string } }) {
         </div>
       </section>
 
+      {location.sections ? (
+        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl space-y-14">
+            {location.sections.map((section) => (
+              <div key={section.heading}>
+                <h2 className="text-2xl font-bold tracking-tight text-ink-900">{section.heading}</h2>
+                {section.paragraphs.map((p, i) => (
+                  <p key={i} className="mt-4 text-base leading-7 text-slate-600"><RichText text={p} /></p>
+                ))}
+                {section.bullets && (
+                  <ul className="mt-5 space-y-4">
+                    {section.bullets.map((b, i) => (
+                      <li key={i} className="flex gap-3">
+                        <Icons.Check className="mt-1 h-5 w-5 flex-shrink-0 text-brass-600" />
+                        <span className="text-base leading-7 text-slate-700"><RichText text={b} /></span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
+            {location.factsCheckedOn && (
+              <p className="text-sm text-slate-500">
+                Grant and legal information on this page was checked against the linked sources on{" "}
+                <time dateTime={location.factsCheckedOn}>
+                  {new Date(location.factsCheckedOn + "T12:00:00").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+                </time>.
+              </p>
+            )}
+          </div>
+        </section>
+      ) : (
+        <>
       {/* Local Context */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
@@ -158,6 +192,9 @@ export default function LocationPage({ params }: { params: { slug: string } }) {
           </div>
         </div>
       </section>
+
+        </>
+      )}
 
       {/* CTA Section */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
