@@ -99,7 +99,7 @@ export default function PrivacyPage() {
             </p>
             <p>
               <strong>Email:</strong> info@civicsafetyadvisors.com<br />
-              <strong>Phone:</strong> [XXX-XXX-XXXX]
+              <strong>Phone:</strong> (203) 676-8193
             </p>
 
             <h2>Changes to This Policy</h2>

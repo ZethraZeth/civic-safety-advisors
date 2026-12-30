@@ -118,7 +118,7 @@ export default function TermsPage() {
             <p>
               <strong>Civic Safety Advisors</strong><br />
               <strong>Email:</strong> info@civicsafetyadvisors.com<br />
-              <strong>Phone:</strong> [XXX-XXX-XXXX]
+              <strong>Phone:</strong> (203) 676-8193
             </p>
           </article>
         </div>

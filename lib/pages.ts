@@ -86,7 +86,7 @@ export const PAGES = {
     path: "/terms",
     title: "Terms of Service",
     description: "The terms of service for civicsafetyadvisors.com: the conditions for using this website and the information Civic Safety Advisors publishes on it.",
-    lastModified: "2026-11-07",
+    lastModified: "2026-12-30",
   },
 } satisfies Record<string, PageMeta>;
 
