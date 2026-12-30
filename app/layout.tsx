@@ -33,6 +33,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
+        {/* Google tag (container GTM-T7D69Q8T), as given by Google's "Set up a Google tag" screen. Keep it first in <head>, and only once. */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T7D69Q8T" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());",
+          }}
+        />
         {/* Fonts used by the template styles (body: Muli, headings: Roboto Slab) */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
