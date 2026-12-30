@@ -232,12 +232,13 @@ export const recentPosts: BlogPost[] = [
     featuredImage: "/assets/images/blog/brick-synagogue-stained-glass.jpg",
     category: "houses-of-worship",
     publishedAt: "2026-12-18",
-    readTime: 4,
+    updatedAt: "2026-12-30",
+    readTime: 5,
     faqs: [
       { question: "What percentage of churches have a security plan?", answer: "In a Lifeway Research phone survey of 1,000 U.S. Protestant pastors conducted in September 2022, 57% said their church has an intentional plan for an active shooter situation. That was down from 62% in the same organization's 2019 survey. In 2022, 81% used at least one of the seven security measures asked about." },
       { question: "How many churches have armed members as part of security?", answer: "In the 2022 Lifeway Research survey, 54% of Protestant pastors said armed church members are part of their security, up from 45% in 2019. Among churches with 250 or more in attendance the share was 74%. In the 2019 survey the share was lower in the Northeast, at 33%." },
       { question: "Do small churches need a security plan?", answer: "Yes. A small church has the same building risks as a large one and fewer people to handle them. In the 2022 survey, 29% of churches with fewer than 50 in attendance used none of the security measures asked about. A plan for a small church can be two pages: who does what in a medical emergency, a fire, a disruptive person, and a violent intruder." },
-      { question: "Should a church allow armed volunteers?", answer: "That is a decision for the congregation's leadership, made in writing, with its insurer and attorney consulted. A church that allows it should set who is approved, what training and practice are required, and what the volunteers are expected to do. A church that does not allow it should say so in a written policy." },
+      { question: "Should a church allow armed volunteers?", answer: "Each congregation decides for itself, in writing, after asking its insurer, its attorney, and its police department. We follow the Secure Community Network's guidance: if a congregation wants armed security, a law enforcement officer who is on duty, off duty, or recently retired with current training is the recommended choice, and armed volunteers are the weakest option because a carry permit is not training to confront an attacker. A church that does rely on armed members should set who is approved, what training is required, and how they identify themselves to police." },
     ],
     content: `
       <p>Pastors and church boards often ask whether other congregations have a security plan. A national survey gives a direct answer, and it shows how much the answer depends on the size of the church.</p>
@@ -266,12 +267,22 @@ export const recentPosts: BlogPost[] = [
       <h2>Five first steps for a small congregation</h2>
       <ol>
         <li><strong>Write a two-page plan.</strong> Cover four situations: a medical emergency, a fire, a disruptive person, and a violent intruder. For each, name who calls 911, who speaks to the congregation, and where people go.</li>
-        <li><strong>Decide the weapons question in writing.</strong> Allowed or not allowed, and if allowed, who is approved and what training is required. Ask your insurer before you decide. An unwritten arrangement leaves the board with no say in who carries or how they are trained.</li>
+        <li><strong>Decide the weapons question in writing.</strong> Allowed or not allowed, and if allowed, who is approved and what training is required. Ask your insurer and your attorney before you decide. An unwritten arrangement leaves the board with no say in who carries or how they are trained. Our view is in the next section.</li>
         <li><strong>Use one main entrance during services, with greeters.</strong> Lock the other doors from the outside once the service starts. Greeters are well placed to notice a problem early.</li>
         <li><strong>Protect children's programs.</strong> A check-in and pickup procedure, and two adults with any group of children.</li>
         <li><strong>Meet your police department.</strong> Invite an officer to walk the building, and give the department a floor plan and a contact list.</li>
       </ol>
       <p>None of the five needs new equipment. Our post on <a href="/blog/5-security-priorities-houses-of-worship">five security priorities for a house of worship</a> goes further on each.</p>
+
+      <h2>Our view on armed volunteers</h2>
+      <p>We follow the position the Secure Community Network set out in its 2020 paper, <a href="https://securecommunitynetwork.org/resources/firearms-and-the-faithful">Firearms and the Faithful</a>. It was written for Jewish congregations, and its reasoning applies to any house of worship.</p>
+      <ul>
+        <li>An armed person is one part of a security plan and does not replace the plan. The assessment, the locked doors, the training, and the relationship with the police come first.</li>
+        <li>If a congregation decides to have armed security, the recommended choice is a law enforcement officer: on duty, off duty, or recently retired with current certification and training. A uniformed officer is the option most likely to deter an attacker and to be recognized by responding police.</li>
+        <li>Armed volunteers are the weakest of the options. A permit to carry is not training to confront an attacker in a crowded room. Volunteers are also unlikely to have training in when not to use force, in handling a person in a mental health crisis, or in working with arriving officers, who may not be able to tell a volunteer from the attacker.</li>
+        <li>Whatever the decision, tell your police department, check your insurance coverage, ask your attorney about liability, and tell the congregation what was decided and why.</li>
+      </ul>
+      <p>The survey shows that many churches have chosen armed members. A congregation that has done so should put the arrangement in writing, set a training standard, and tell the police who those members are. A congregation that cannot pay for an officer every week can ask its police department about coverage for its largest services and events.</p>
 
       <h2>Where to start</h2>
       <p>Our <a href="/assessment">free security self-assessment</a> takes about 20 minutes and shows where a congregation stands. If you want help writing the plan, see our <a href="/services/emergency-response-plans">emergency response plans</a> service. Related reading: <a href="/blog/emergency-response-plan-where-to-start">where to start on an emergency response plan</a> and <a href="/blog/how-to-get-security-assessment-connecticut-free-paid-options">free and paid ways to get a security assessment in Connecticut</a>.</p>
