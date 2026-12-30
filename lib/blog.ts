@@ -37,6 +37,119 @@ export interface BlogPost {
 
 export const recentPosts: BlogPost[] = [
   {
+    slug: "property-manager-staff-safety-survey-what-to-do",
+    metaTitle: "Property Staff Safety: 2026 Survey Numbers and What to Do",
+    metaDescription: "Two 2026 surveys found most property management staff worry about their safety at work. The numbers, the tasks that feel unsafe, and six steps to take.",
+    title: "Most Property Management Staff Feel Unsafe at Times: What Two 2026 Surveys Found and What to Do",
+    summary: "In a July 2026 Portland State University survey of 321 property management professionals, 69.5% said they sometimes face situations that make them concerned for their personal safety, and 58.3% had avoided a tenant interaction because of it. An owner or housing authority can lower that risk with written entry procedures, a rule for working alone, a simple incident log, and training in handling aggressive behavior.",
+    excerpt:
+      "What two 2026 surveys of property managers and rental staff found about threats and safety at work, which tasks feel least safe, and six steps an owner or housing authority can take.",
+    featuredImage: "/assets/images/blog/cameras-apartment-building.jpg",
+    category: "training-tips",
+    publishedAt: "2026-12-30",
+    readTime: 5,
+    faqs: [
+      { question: "How many property managers feel unsafe at work?", answer: "In a July 2026 survey of 321 property management professionals by the Center for Real Estate at Portland State University, 69.5% said they sometimes encounter situations that make them concerned for their personal safety. In an August 2026 member survey by the Southern California Rental Housing Association, 64% of respondents said rental staff often or sometimes feel unsafe." },
+      { question: "Which property management tasks feel least safe to staff?", answer: "In the Portland State survey, maintenance requests and unit upgrades or renovations had the highest shares of staff who said they never feel safe doing them, at 19.1% and 25.8%. Most respondents said they feel safe most of the time giving tours and collecting rent." },
+      { question: "What can a housing provider do to protect maintenance and office staff?", answer: "Write down how staff enter an occupied unit, set a rule for when a job needs two people, give staff a way to call for help, log every threat and incident in one place, train staff to handle aggressive behavior, and review the buildings and offices where staff work. Most of these steps cost staff time, not equipment." },
+      { question: "Should maintenance staff enter an apartment alone?", answer: "It depends on the unit and the history. Many properties allow solo entry for routine work and require a second person, or the resident at home, when there has been a threat or an accusation involving that unit. The rule should be written down so each staff member is not left to decide alone." },
+    ],
+    content: `
+      <p>Two surveys published in 2026 asked people who manage rental housing how safe they feel at work. Both were done on the West Coast. The jobs they describe are the same jobs done in Connecticut: entering units, enforcing the lease, working the office alone, and walking the property after hours.</p>
+
+      <h2>What the surveys found</h2>
+      <p>The Center for Real Estate at Portland State University surveyed 321 property management professionals in July 2026. About a third worked in affordable housing. The <a href="https://katu.com/resources/pdf/d6e4c34d-fec1-4463-bb20-2d4a64128297-PSUSafetyandSecuritySurvey2026_Final.pdf">survey results</a> were released in September.</p>
+      <table>
+        <thead><tr><th>Question</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Sometimes face situations that make them concerned for their personal safety</td><td>69.5%</td></tr>
+          <tr><td>Have avoided a tenant interaction because of safety concerns</td><td>58.3%</td></tr>
+          <tr><td>Verbally abused "sometimes" in the past 12 months</td><td>60.2%</td></tr>
+          <tr><td>Verbally abused half the time or more</td><td>20.3%</td></tr>
+          <tr><td>Intimidated "sometimes" in the past 12 months</td><td>50.8%</td></tr>
+          <tr><td>Physically assaulted at least sometimes in the past 12 months</td><td>About 12%</td></tr>
+          <tr><td>Have asked security or police for help at work</td><td>75.7%</td></tr>
+          <tr><td>Dissatisfied with the police response</td><td>47.1%</td></tr>
+          <tr><td>Say safety concerns affect their stress somewhat or very much</td><td>70.7%</td></tr>
+        </tbody>
+      </table>
+      <p>The Southern California Rental Housing Association surveyed 133 of its member businesses and <a href="https://www.socalrha.org/news/survey-of-southern-california-housing-providers-highlights-growing-safety-concerns">published the results</a> in August 2026. In that survey, 76% reported threats, harassment, intimidation, or violence in the past five years, and 64% said rental staff often or sometimes feel unsafe. Of the incidents reported, 93% involved verbal harassment or threats, 25% involved physical violence, and police were called in 45%.</p>
+      <p>Read both with their limits in mind. Neither is a random national sample. One covers a single metro area, and the other is a trade association asking its own members. They agree with each other on the main point: threats toward property staff are common, and physical violence is less common but real.</p>
+
+      <h2>Which tasks feel least safe</h2>
+      <p>The Portland State survey asked about specific tasks. Most respondents said they feel safe most of the time giving tours and collecting rent. The tasks with the highest shares of staff who said they never feel safe were unit upgrades and renovations (25.8%) and maintenance requests (19.1%).</p>
+      <p>Those are the tasks that put one staff member inside someone's home or in a dispute with them. That is where written procedures help most.</p>
+
+      <h2>Six steps an owner or housing authority can take</h2>
+      <ol>
+        <li><strong>Write down how staff enter an occupied unit.</strong> Notice given, knock and announce, door left open, what to do when the resident objects, and what gets recorded on the work order. Staff who follow a written procedure are easier to defend when a resident makes an accusation.</li>
+        <li><strong>Set a rule for working alone.</strong> List the situations that need two people or the resident at home: a unit with a prior threat, an accusation against staff, a lease enforcement visit. Leave routine work to one person.</li>
+        <li><strong>Give staff a way to call for help.</strong> A check-in call, a radio, or a phone app with a panic function. Decide who answers and what they do.</li>
+        <li><strong>Log every threat and incident in one place.</strong> Date, unit, what was said or done, who was told. A log shows which units and which tasks produce the trouble, and it supports a lease action or a police report later.</li>
+        <li><strong>Train staff to handle aggressive behavior.</strong> How to end a conversation, when to leave, and when to call the police. Include maintenance staff, who are often left out of office training.</li>
+        <li><strong>Review the places staff work.</strong> The office counter, the back door, the maintenance shop, parking, and lighting on the routes staff walk.</li>
+      </ol>
+
+      <h2>Where cameras fit</h2>
+      <p>Respondents in the Portland State survey asked for on-site security, among other things. Cameras help with common areas and with settling disputes after the fact. They do not replace an entry procedure or a rule for working alone. Decide who reviews footage, how long it is kept, and what staff and residents are told before buying anything. Our post on <a href="/blog/before-you-buy-cameras-apartment-buildings">what to decide before you buy cameras for an apartment building</a> covers this.</p>
+
+      <h2>Where to start</h2>
+      <p>Ask your staff the survey's first question: do you sometimes face situations that make you concerned for your safety, and doing what? Their answers tell you which of the six steps comes first. Our <a href="/assessment">free security self-assessment</a> takes about 20 minutes and covers buildings and procedures. For a written review of staff safety with procedures and training, see our <a href="/services/workplace-violence-employee-safety">workplace violence and employee safety</a> service. Related reading: <a href="/blog/workplace-violence-risk-assessment">what a workplace violence risk assessment covers</a> and <a href="/blog/cost-of-workplace-assault-connecticut-employer">what a workplace assault costs a Connecticut employer</a>.</p>
+    `,
+  },
+  {
+    slug: "library-staff-safety-aggressive-patrons-what-to-do",
+    metaTitle: "Library Staff Safety: Study Numbers and Steps to Take",
+    metaDescription: "A national study found 68.5% of urban library workers had faced violent or aggressive patrons. What the study says and six steps a library can take.",
+    title: "Library Staff Safety: What the Urban Library Trauma Study Found and Six Steps a Library Can Take",
+    summary: "In the Urban Library Trauma Study, 68.5% of urban library workers surveyed said they had experienced violent or aggressive behavior from patrons, and many said the way their library handled incidents made things worse. A library director or board can respond with a short written code of conduct applied the same way every time, an incident report that gets a reply, training, and a review of the service desks and exits.",
+    excerpt:
+      "What a national study of urban library workers found about aggressive patrons and management response, and six steps a library director or board can take.",
+    featuredImage: "/assets/images/blog/inspection-checklist.jpg",
+    category: "training-tips",
+    publishedAt: "2026-12-27",
+    readTime: 4,
+    faqs: [
+      { question: "How common is aggressive behavior toward library staff?", answer: "In the Urban Library Trauma Study, released in 2022 and based on a 2021 survey of more than 435 urban library workers, 68.5% said they had experienced violent or aggressive behavior from patrons. The study covered urban public libraries, so the share in a small-town library may differ." },
+      { question: "What did library workers say about how management handled incidents?", answer: "The study reported that staff often felt unsupported or not believed, that communication after incidents was poor, and that policies were applied inconsistently. It concluded that much of the harm came from how incidents were handled inside the library." },
+      { question: "Does a library need a security guard?", answer: "Not always. A guard helps in a branch with frequent incidents, and a guard costs far more than the other steps. Start with a written code of conduct, an incident log, staff training, and a review of the desks and exits. The incident log will show whether a guard is needed and at which hours." },
+      { question: "What should a library's incident report include?", answer: "The date and time, the location in the building, what happened, who was involved, what staff did, whether police were called, and what follow-up the staff member needs. A supervisor should reply to every report so staff know it was read." },
+    ],
+    content: `
+      <p>Library staff deal with the public all day, with no appointment and no screening at the door. A national study asked them what that is like. The most quoted number is that about two in three had faced violent or aggressive behavior from patrons. The finding that matters more for a director or a board is what staff said happened afterward.</p>
+
+      <h2>What the study found</h2>
+      <p>The Urban Library Trauma Study was run by Urban Librarians Unite with the New York Library Association and St. John's University, and funded by the federal Institute of Museum and Library Services. It surveyed more than 435 urban library workers in August and September 2021 and was released at the American Library Association's annual conference in 2022. <a href="https://www.publishersweekly.com/pw/by-topic/industrynews/libraries/article/89798-groundbreaking-new-study-explores-trauma-stress-in-frontline-library-workers.html">Publishers Weekly summarized the findings</a>.</p>
+      <table>
+        <thead><tr><th>Finding</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Experienced violent or aggressive behavior from patrons</td><td>68.5%</td></tr>
+          <tr><td>Experienced violent or aggressive behavior from coworkers</td><td>22%</td></tr>
+          <tr><td>Said their library offers workplace mental health resources</td><td>64%</td></tr>
+          <tr><td>Respondents who said they had used those resources</td><td>20 people</td></tr>
+        </tbody>
+      </table>
+      <p>The study also reported that library administrations often did not address these incidents well. Staff described not being supported, not being believed, poor communication, and policies applied differently from one day to the next. The report says much of the harm came from how incidents were handled inside the library.</p>
+      <p>Two limits apply. The survey covered urban public libraries, and the people who chose to answer may be those with the strongest experiences. It still tells a board what to ask its own staff.</p>
+
+      <h2>Six steps a library can take</h2>
+      <ol>
+        <li><strong>Write a short code of conduct and apply it the same way every time.</strong> One page that patrons can read. Staff need to know that a supervisor will back them when they enforce it.</li>
+        <li><strong>Set the steps for a disruptive patron.</strong> Who speaks to the patron, when a second staff member joins, when the patron is asked to leave, and when staff call the police. Write down how a suspension from the building works and who decides.</li>
+        <li><strong>Use one incident report, and reply to every one.</strong> The study's main complaint was about what happened after an incident. A supervisor who answers each report within a few days fixes much of that.</li>
+        <li><strong>Train staff to handle aggressive behavior.</strong> Include part-time staff, pages, and custodians. Cover how to end a conversation, when to step away, and how to call for help from the desk.</li>
+        <li><strong>Review the building.</strong> Can desk staff see the entrance and the restrooms? Do they have a way out from behind the desk? Do staff-only doors lock? Is anyone ever alone in the building at opening or closing?</li>
+        <li><strong>Check in after an incident.</strong> Ask the staff member what they need, and tell them what was done about the patron.</li>
+      </ol>
+
+      <h2>For library boards</h2>
+      <p>A board can ask the director for three things: the code of conduct, the count of incident reports for the past year, and the date of the last staff training. If any of the three does not exist, that is the place to start. Connecticut public libraries are run by towns or by library associations, and none of these three items needs a capital request.</p>
+
+      <h2>Where to start</h2>
+      <p>Our <a href="/assessment">free security self-assessment</a> takes about 20 minutes and covers the building and the procedures. For written procedures and staff training, see our <a href="/services/workplace-violence-employee-safety">workplace violence and employee safety</a> service. Related reading: <a href="/blog/workplace-violence-risk-assessment">what a workplace violence risk assessment covers</a> and <a href="/blog/front-desk-safety-medical-dental-offices-connecticut">front desk safety</a>, which was written for medical offices and applies to any public service desk.</p>
+    `,
+  },
+  {
     slug: "how-to-get-security-assessment-connecticut-free-paid-options",
     metaTitle: "Security Assessment in Connecticut: Free and Paid Options",
     metaDescription: "Six ways to get a security assessment in Connecticut, what each costs and produces, how to request the free ones, and when a free one is enough.",
@@ -106,6 +219,62 @@ export const recentPosts: BlogPost[] = [
 
       <h2>Where to start</h2>
       <p>Take the <a href="/assessment">free self-assessment</a> today, then call your police department and email CISA so both requests are already made. If you would prefer not to do it yourself, the free options do not go far enough, or you cannot wait for a date, our <a href="/services/threat-vulnerability-assessment">threat and vulnerability assessment</a> is the paid version, with the visit and report dates agreed before we start. For grant timing, read <a href="/blog/prepare-connecticut-nonprofit-security-grant-next-round">how to prepare for the next Connecticut security grant round</a>. Houses of worship can see what an assessor looks at first in our <a href="/blog/5-security-priorities-houses-of-worship">five security priorities</a>, and employers concerned about aggression toward staff can read <a href="/blog/workplace-violence-risk-assessment">what a workplace violence risk assessment covers</a>.</p>
+    `,
+  },
+  {
+    slug: "church-security-plan-survey-what-small-churches-can-do",
+    metaTitle: "Church Security Plans: Survey Numbers and First Steps",
+    metaDescription: "A survey of 1,000 Protestant pastors found 57% have an active shooter plan and 17% have no security measures. The numbers by church size and first steps.",
+    title: "How Many Churches Have a Security Plan? Survey Numbers and First Steps for a Small Congregation",
+    summary: "In a Lifeway Research survey of 1,000 Protestant pastors, 57% said their church has an intentional plan for an active shooter, 54% rely on armed church members, and 17% use none of the seven measures asked about. Among churches with fewer than 50 people in attendance, 29% use none, and a small congregation can start with a written plan, a decision about weapons, and trained greeters.",
+    excerpt:
+      "What a survey of 1,000 pastors shows about church security plans, armed members, and small congregations, with five first steps that cost little.",
+    featuredImage: "/assets/images/blog/brick-synagogue-stained-glass.jpg",
+    category: "houses-of-worship",
+    publishedAt: "2026-12-18",
+    readTime: 4,
+    faqs: [
+      { question: "What percentage of churches have a security plan?", answer: "In a Lifeway Research phone survey of 1,000 U.S. Protestant pastors conducted in September 2022, 57% said their church has an intentional plan for an active shooter situation. That was down from 62% in the same organization's 2019 survey. In 2022, 81% used at least one of the seven security measures asked about." },
+      { question: "How many churches have armed members as part of security?", answer: "In the 2022 Lifeway Research survey, 54% of Protestant pastors said armed church members are part of their security, up from 45% in 2019. Among churches with 250 or more in attendance the share was 74%. In the 2019 survey the share was lower in the Northeast, at 33%." },
+      { question: "Do small churches need a security plan?", answer: "Yes. A small church has the same building risks as a large one and fewer people to handle them. In the 2022 survey, 29% of churches with fewer than 50 in attendance used none of the security measures asked about. A plan for a small church can be two pages: who does what in a medical emergency, a fire, a disruptive person, and a violent intruder." },
+      { question: "Should a church allow armed volunteers?", answer: "That is a decision for the congregation's leadership, made in writing, with its insurer and attorney consulted. A church that allows it should set who is approved, what training and practice are required, and what the volunteers are expected to do. A church that does not allow it should say so in a written policy." },
+    ],
+    content: `
+      <p>Pastors and church boards often ask whether other congregations have a security plan. A national survey gives a direct answer, and it shows how much the answer depends on the size of the church.</p>
+
+      <h2>What the survey found</h2>
+      <p>Lifeway Research surveyed 1,000 U.S. Protestant pastors by phone in September 2022 and <a href="https://news.lifeway.com/2023/06/06/planning-and-armed-congregants-top-church-security-measures/">published the results in June 2023</a>. It asked similar questions <a href="https://news.lifeway.com/2020/01/28/most-churches-plan-for-potential-gunman-divided-over-armed-congregants/">in 2019</a>. The survey covers Protestant churches only.</p>
+      <table>
+        <thead><tr><th>Security measure</th><th>2019</th><th>2022</th></tr></thead>
+        <tbody>
+          <tr><td>Intentional plan for an active shooter situation</td><td>62%</td><td>57%</td></tr>
+          <tr><td>Armed church members</td><td>45%</td><td>54%</td></tr>
+          <tr><td>Radio communication among security personnel</td><td>28%</td><td>26%</td></tr>
+          <tr><td>No-firearms policy for the building</td><td>27%</td><td>21%</td></tr>
+          <tr><td>Armed private security on site</td><td>23%</td><td>20%</td></tr>
+          <tr><td>Uniformed police officers on site</td><td>6%</td><td>5%</td></tr>
+          <tr><td>Metal detectors at entrances</td><td>3%</td><td>1%</td></tr>
+          <tr><td>None of these</td><td>18%</td><td>17%</td></tr>
+        </tbody>
+      </table>
+      <p>Between the two surveys, the share of churches with a plan went down and the share relying on armed members went up. A church can have armed members in the pews and nothing in writing about what they or anyone else should do.</p>
+
+      <h2>Small churches are the least prepared</h2>
+      <p>In 2022, 29% of churches with fewer than 50 people in attendance used none of the seven measures. Among churches with 250 or more, 74% had a plan, 74% had armed members, and 27% had uniformed police on site. In 2019, 45% of the smallest churches had a plan, compared with 77% of the largest.</p>
+      <p>Region matters too. In the 2019 survey, 33% of pastors in the Northeast reported armed members, compared with 51% in the South. A Connecticut congregation may be less likely than the national figure suggests to have armed members, which makes the written plan more important.</p>
+
+      <h2>Five first steps for a small congregation</h2>
+      <ol>
+        <li><strong>Write a two-page plan.</strong> Cover four situations: a medical emergency, a fire, a disruptive person, and a violent intruder. For each, name who calls 911, who speaks to the congregation, and where people go.</li>
+        <li><strong>Decide the weapons question in writing.</strong> Allowed or not allowed, and if allowed, who is approved and what training is required. Ask your insurer before you decide. An unwritten arrangement leaves the board with no say in who carries or how they are trained.</li>
+        <li><strong>Use one main entrance during services, with greeters.</strong> Lock the other doors from the outside once the service starts. Greeters are well placed to notice a problem early.</li>
+        <li><strong>Protect children's programs.</strong> A check-in and pickup procedure, and two adults with any group of children.</li>
+        <li><strong>Meet your police department.</strong> Invite an officer to walk the building, and give the department a floor plan and a contact list.</li>
+      </ol>
+      <p>None of the five needs new equipment. Our post on <a href="/blog/5-security-priorities-houses-of-worship">five security priorities for a house of worship</a> goes further on each.</p>
+
+      <h2>Where to start</h2>
+      <p>Our <a href="/assessment">free security self-assessment</a> takes about 20 minutes and shows where a congregation stands. If you want help writing the plan, see our <a href="/services/emergency-response-plans">emergency response plans</a> service. Related reading: <a href="/blog/emergency-response-plan-where-to-start">where to start on an emergency response plan</a> and <a href="/blog/how-to-get-security-assessment-connecticut-free-paid-options">free and paid ways to get a security assessment in Connecticut</a>.</p>
     `,
   },
   {
