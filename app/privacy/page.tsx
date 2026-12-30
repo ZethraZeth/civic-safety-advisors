@@ -16,7 +16,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 text-base text-slate-600">
-            Last updated: January 2025
+            Last updated: December 2026
           </p>
         </div>
       </section>
@@ -79,6 +79,17 @@ export default function PrivacyPage() {
               Our website may use cookies to enhance user experience. You can choose to
               disable cookies through your browser settings, though this may limit
               functionality.
+            </p>
+            <p>
+              We use Google Analytics to understand how visitors use this website, such
+              as which pages are viewed and how visitors arrive. Google Analytics uses
+              cookies and collects information such as your approximate location, device
+              and browser type. We do not use it to identify individual visitors. You can
+              opt out with the{" "}
+              <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">
+                Google Analytics opt-out browser add-on
+              </a>
+              .
             </p>
 
             <h2>Contact Us</h2>

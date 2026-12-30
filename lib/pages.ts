@@ -68,7 +68,7 @@ export const PAGES = {
     path: "/privacy",
     title: "Privacy Policy",
     description: "The privacy policy for civicsafetyadvisors.com: what information Civic Safety Advisors collects through this website and how it is used.",
-    lastModified: "2026-11-05",
+    lastModified: "2026-12-30",
   },
   resources: {
     path: "/resources",
